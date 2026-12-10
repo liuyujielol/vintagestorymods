@@ -1,0 +1,144 @@
+[
+	// ---------------------------------------------------------------------
+	// Red Clay to Fire Clay
+	//
+	// Vanilla clay generation lives in game:worldgen/deposits/soil/clay.json.
+	// Entry layout there (1.22.x):
+	//   [0] red clay on soil            triesPerChunk 0.019
+	//   [1] blue clay on soil           triesPerChunk 0.004
+	//   [2] fire clay in bauxite (small)  triesPerChunk 0.004
+	//   [3] fire clay in bauxite (large)  triesPerChunk 0.0002
+	//   [4] red clay on gravel, cold      triesPerChunk 0.01
+	//   [5] red clay on soil, cold        triesPerChunk 0.01
+	//
+	// Strategy: halve each red clay entry, then append an identical entry
+	// that places rawclay-fire-* instead. Result: roughly half of all red
+	// clay deposits become fire clay deposits, with no code involved.
+	//
+	// To change the split, keep both values equal and make them sum to the
+	// original triesPerChunk. E.g. 0.0142 + 0.0048 = 0.019 for a 75/25 split.
+	// ---------------------------------------------------------------------
+
+	// --- 1. halve the three vanilla red clay deposits ---------------------
+
+	// temperate red clay on soil: 0.019 -> 0.0095
+	{
+		"file": "game:worldgen/deposits/soil/clay.json",
+		"op": "replace",
+		"path": "/0/triesPerChunk",
+		"value": 0.0095
+	},
+
+	// cold climate red clay on gravel: 0.01 -> 0.005
+	{
+		"file": "game:worldgen/deposits/soil/clay.json",
+		"op": "replace",
+		"path": "/4/triesPerChunk",
+		"value": 0.005
+	},
+
+	// cold climate red clay on soil: 0.01 -> 0.005
+	{
+		"file": "game:worldgen/deposits/soil/clay.json",
+		"op": "replace",
+		"path": "/5/triesPerChunk",
+		"value": 0.005
+	},
+
+	// --- 2. append the matching fire clay deposits ------------------------
+
+	// temperate fire clay on soil, mirroring entry [0] at half the rate.
+	// rawclay-fire-* resolves against the same grasscoverage variants as
+	// rawclay-red-* (none / verysparse), so the variant map is reused as-is.
+	{
+		"file": "game:worldgen/deposits/soil/clay.json",
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"code": "fireclay",
+			"triesPerChunk": 0.0095,
+			"generator": "disc-followsurfacebelow",
+			"attributes": {
+				"inblock": {
+					"code": "soil-*",
+					"name": "fertcover",
+					"allowedVariants": [ "low-none", "medium-none", "low-verysparse", "medium-verysparse", "low-sparse", "medium-sparse", "low-normal", "medium-normal" ]
+				},
+				"placeblock": {
+					"code": "rawclay-fire-*",
+					"name": "clayfertcover",
+					"allowedVariantsByInBlock": {
+						"soil-low-none": [ "none" ],
+						"soil-medium-none": [ "none" ],
+						"soil-low-verysparse": [ "verysparse" ],
+						"soil-medium-verysparse": [ "verysparse" ],
+						"soil-low-sparse": [ "verysparse" ],
+						"soil-medium-sparse": [ "verysparse" ],
+						"soil-low-normal": [ "verysparse" ],
+						"soil-medium-normal": [ "verysparse" ]
+					}
+				},
+				"withLastLayerBlockCallback": true,
+				"radius": { "dist": "uniform", "avg": 13, "var": 6 },
+				"depth": { "dist": "uniform", "avg": 0, "var": 0 },
+				"thickness": { "avg": 3.3, "var": 1 },
+				"maxYRoughness": 1
+			},
+			"climate": {
+				"minRain": 0.27,
+				"minTemp": -10
+			}
+		}
+	},
+
+	// cold climate fire clay on gravel, mirroring entry [4]
+	{
+		"file": "game:worldgen/deposits/soil/clay.json",
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"code": "fireclay",
+			"triesPerChunk": 0.005,
+			"generator": "disc-followsurfacebelow",
+			"attributes": {
+				"inblock": { "code": "gravel-*" },
+				"placeblock": { "code": "rawclay-fire-verysparse" },
+				"withLastLayerBlockCallback": true,
+				"radius": { "dist": "uniform", "avg": 4, "var": 2 },
+				"depth": { "dist": "uniform", "avg": 0, "var": 0 },
+				"thickness": { "avg": 1, "var": 0 },
+				"maxYRoughness": 1
+			},
+			"climate": {
+				"minRain": 0.27,
+				"minTemp": -25,
+				"maxTemp": -10.1
+			}
+		}
+	},
+
+	// cold climate fire clay on soil, mirroring entry [5]
+	{
+		"file": "game:worldgen/deposits/soil/clay.json",
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"code": "fireclay",
+			"triesPerChunk": 0.005,
+			"generator": "disc-followsurfacebelow",
+			"attributes": {
+				"inblock": { "code": "soil-*" },
+				"placeblock": { "code": "rawclay-fire-verysparse" },
+				"withLastLayerBlockCallback": true,
+				"radius": { "dist": "uniform", "avg": 4, "var": 2 },
+				"depth": { "dist": "uniform", "avg": 0, "var": 0 },
+				"thickness": { "avg": 1, "var": 0 },
+				"maxYRoughness": 1
+			},
+			"climate": {
+				"minTemp": -25,
+				"maxTemp": -10.1
+			}
+		}
+	}
+]

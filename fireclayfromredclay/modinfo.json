@@ -1,0 +1,14 @@
+{
+  "type": "content",
+  "modid": "fireclayfromredclay",
+  "name": "Red Clay to Fire Clay",
+  "description": "Half of the world's red clay deposits are replaced by fire clay deposits. Clientside optional, worldgen is serverside.",
+  "authors": [ "skye" ],
+  "version": "1.0.0",
+  "side": "Server",
+  "requiredOnServer": true,
+  "dependencies": {
+    "game": "1.22.0",
+    "survival": "1.22.0"
+  }
+}
