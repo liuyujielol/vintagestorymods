@@ -63,6 +63,8 @@ namespace SpawnCamp
         private SpawnCampConfig config;
         private int cellSize = 20;        // 3x3 grid cell size (computed from the chosen buildings)
         private int townHalfExtent = 38;  // structure/vegetation suppression radius
+        private int townBaseY = int.MinValue;   // shared terrain height for all town buildings
+        private int[] replaceWithBlockLayersBlockids;
 
         private ICoreServerAPI sapi;
         private IWorldGenBlockAccessor worldgenBlockAccessor;
@@ -139,6 +141,8 @@ namespace SpawnCamp
 
                 sapi.Logger.Notification($"[spawncamp] town center = {centerX}, {centerZ}");
 
+                replaceWithBlockLayersBlockids = ResolveBlockLayerIds();
+
                 ForceFlatLandform();
                 BuildSlots();
                 RegisterStructureProvider();
@@ -179,6 +183,21 @@ namespace SpawnCamp
             {
                 sapi.Logger.Error("[spawncamp] ForceLandformAt failed: " + e);
             }
+        }
+
+        /// <summary>
+        /// Block ids of the vanilla soil layers that should be replaced by the locally
+        /// appropriate block layer, the same way vanilla worldgen structures do it.
+        /// </summary>
+        private int[] ResolveBlockLayerIds()
+        {
+            var ids = new List<int>();
+            foreach (var code in new[] { "soil-low-normal", "soil-low-none" })
+            {
+                var block = sapi.World.GetBlock(new AssetLocation("game:" + code));
+                if (block != null) ids.Add(block.BlockId);
+            }
+            return ids.Count > 0 ? ids.ToArray() : null;
         }
 
         private void RegisterStructureProvider()
@@ -515,7 +534,7 @@ namespace SpawnCamp
                         true,    // replace meta filler/pathway blocks so interiors become air
                         false,   // don't resolve imports
                         null,    // no rock type remaps
-                        null,    // no block layer replacement
+                        replaceWithBlockLayersBlockids,   // vanilla soil -> local block layers
                         null,    // no rock block
                         false);  // keep surface terrain blending
 
@@ -576,16 +595,20 @@ namespace SpawnCamp
                 int startX = cellX - slot.Schematic.SizeX / 2;
                 int startZ = cellZ - slot.Schematic.SizeZ / 2;
 
-                // Read terrain height from the current chunk column at the column closest to the
-                // structure center inside this chunk. The forced veryflat landform keeps the whole
-                // town area at (almost) the same height.
-                int lx = GameMath.Clamp(cellX - request.ChunkX * 32, 0, 31);
-                int lz = GameMath.Clamp(cellZ - request.ChunkZ * 32, 0, 31);
-                ushort[] heightMap = request.Chunks[0].MapChunk.WorldGenTerrainHeightMap;
-                int terrainY = heightMap[lz * 32 + lx];
-                if (terrainY <= 0) terrainY = sapi.World.SeaLevel;
+                // All buildings share one terrain height. Reading the height separately for
+                // each building could put some of them several blocks into the ground when the
+                // first chunk they touch is not the chunk of their own center column.
+                if (townBaseY == int.MinValue)
+                {
+                    int lx = GameMath.Clamp(centerX - request.ChunkX * 32, 0, 31);
+                    int lz = GameMath.Clamp(centerZ - request.ChunkZ * 32, 0, 31);
+                    ushort[] heightMap = request.Chunks[0].MapChunk.WorldGenTerrainHeightMap;
+                    int terrainY = heightMap[lz * 32 + lx];
+                    townBaseY = terrainY > 0 ? terrainY : sapi.World.SeaLevel;
+                    sapi.Logger.Notification($"[spawncamp] town base height = {townBaseY} (from chunk {request.ChunkX},{request.ChunkZ})");
+                }
 
-                slot.BaseY = terrainY + slot.OffsetY;
+                slot.BaseY = townBaseY + slot.OffsetY;
                 slot.Location = new Cuboidi(
                     startX, slot.BaseY, startZ,
                     startX + slot.Schematic.SizeX, slot.BaseY + slot.Schematic.SizeY, startZ + slot.Schematic.SizeZ);

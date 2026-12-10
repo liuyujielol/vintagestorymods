@@ -4,6 +4,6 @@
   "name": "Spawn Camp",
   "authors": ["skye"],
   "description": "Spawns one treasure hunter camp in the center and one building for each of the eight trader types around the world spawn, in a 3x3 grid with touching footprints and land claims covering the spawn area.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "dependencies": { "game": "1.22.7" }
 }

@@ -18,12 +18,13 @@ namespace SpawnCamp
 
         /// <summary>
         /// Styles to choose from when <see cref="BuildingStyle"/> is "random".
-        /// The default list excludes "outpost" and "treehouse" because those buildings are
-        /// much larger than the others.
+        /// The default list excludes styles that are not meant to stand on flat ground:
+        /// "repurposed" (a cellar / basement ruin), "treehouse" (built on trees) and
+        /// "outpost" (much larger than the other buildings). They can still be added manually.
         /// </summary>
         public string[] RandomStyles = new string[]
         {
-            "forest", "shallow", "hotdry", "repurposed", "cold", "plains"
+            "forest", "shallow", "hotdry", "cold", "plains"
         };
 
         /// <summary>
