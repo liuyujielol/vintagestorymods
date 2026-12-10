@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "fall32blocks",
+  "name": "Fall 32 Blocks",
+  "authors": ["skye"],
+  "description": "让累计垂直落差达到 32 格的瀑布变成急流（rapidwater），使玩家可以自己制造驱动水车的急流。",
+  "version": "1.0.0",
+  "dependencies": {
+    "game": "1.22.7"
+  }
+}

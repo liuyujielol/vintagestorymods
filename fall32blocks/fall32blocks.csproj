@@ -1,0 +1,75 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!--
+      目标框架必须与游戏一致：Vintage Story 1.22.x 运行在 .NET 10 上。
+      写成 net9.0 / net8.0 会导致程序集无法被游戏加载。
+    -->
+    <TargetFramework>net10.0</TargetFramework>
+
+    <!--
+      程序集名必须与 modinfo.json 的 modid 完全一致。
+      游戏按 "<modid>.dll" 查找入口程序集，不一致会报 "Mod dll not found"。
+    -->
+    <AssemblyName>fall32blocks</AssemblyName>
+    <RootNamespace>Fall32Blocks</RootNamespace>
+
+    <!--
+      关闭可空引用与隐式 using：本模组直接调用游戏 API，
+      null 检查全部手写，避免编译器在游戏返回 null 的路径上产生噪音。
+    -->
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <!--
+      不要按 TFM 生成 bin/Release/net10.0/ 子目录，
+      打包时要求 dll 与 modinfo.json 同级。
+    -->
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+
+    <!-- 调试符号保留，方便崩溃栈回溯；发布时可删 pdb -->
+    <DebugType>portable</DebugType>
+
+    <!-- 关闭“未使用 using”之外的噪音警告，保持构建输出干净 -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      所有游戏程序集一律 Private=false：
+      游戏的 DLL 必须由游戏目录提供，绝不能复制进模组输出目录，
+      否则会造成版本冲突（客户端/服务端各加载一份不同的 VintagestoryAPI）。
+    -->
+    <Reference Include="VintagestoryAPI">
+      <HintPath>$(VS_SERVER_DIR)/VintagestoryAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="VintagestoryLib">
+      <HintPath>$(VS_SERVER_DIR)/VintagestoryLib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <!--
+      Harmony 2 随游戏一起发布（Lib/0Harmony.dll）。
+      不要从 NuGet 引入 HarmonyX：版本与游戏内置的不一致会引发补丁失效甚至启动崩溃。
+    -->
+    <Reference Include="0Harmony">
+      <HintPath>$(VS_SERVER_DIR)/Lib/0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!--
+    明确要求设置 VS_SERVER_DIR 环境变量，避免有人在没指向游戏目录时构建出
+    一个“能编译但引用错误”的 DLL。
+  -->
+  <Target Name="RequireVsServerDir" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="'$(VS_SERVER_DIR)' == ''"
+           Text="VS_SERVER_DIR 未设置。请指向解压后的 Vintage Story 1.22.7 目录（其中包含 VintagestoryServer.dll）。" />
+    <Error Condition="!Exists('$(VS_SERVER_DIR)/VintagestoryAPI.dll')"
+           Text="在 $(VS_SERVER_DIR) 下找不到 VintagestoryAPI.dll，请检查 VS_SERVER_DIR 是否正确。" />
+  </Target>
+
+</Project>
