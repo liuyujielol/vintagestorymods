@@ -1,0 +1,8 @@
+[
+  {
+    "op": "remove",
+    "path": "/structures/5",
+    "file": "game:worldgen/storystructures.json",
+    "side": "Server"
+  }
+]
