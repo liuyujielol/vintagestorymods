@@ -1,21 +1,32 @@
-# random.txt - 随机事件 / random events (three different symbols)
+# random.txt - Reward table for the random event outcome (three different symbols).
 #
-# 格式：event health <数值|full> [权重=1]
-#       event hunger <数值|full> [权重=1]
-#   health: 数值为正表示恢复生命值，为负表示失去生命值；full 表示回满。
-#   生命值始终被限制在 1 到最大生命值之间。
-#   hunger: 数值为正表示恢复饱食度，为负表示减少饱食度；full 表示吃饱。
-#   饱食度始终被限制在 0 到最大饱食度之间（玩家默认上限 1500）。
-# 默认内容与开发参考清单 all-items.txt 的 RANDOM 分节一致；游戏内请编辑 ModConfig/slotmachine/random.txt。
+# Purpose:
+#   Defines the health and hunger events used when the slot machine stops on
+#   three different symbols.
+#
+# Entry format (one entry per line; blank lines and lines starting with # are ignored):
+#   event health <value|full> [weight=1]
+#   event hunger <value|full> [weight=1]
+#
+# Editing notes:
+#   - health > 0 restores health, health < 0 removes health, full restores to max.
+#   - hunger > 0 restores saturation, hunger < 0 reduces saturation, full fills to max.
+#   - Values are clamped to 1..max health and 0..max saturation (default 1500).
+#   - Edit ModConfig/slotmachine/random.txt for a world-specific copy, or this
+#     file to change the shipped defaults; restart the world or run
+#     /slotmachine reload after editing.
+#   - Weight controls relative chance within this table.
+#   - Keep one entry per line. Invalid lines are reported and skipped without
+#     discarding valid entries.
 
-# ---- 生命值事件 health events ----
+# ---- health events ----
 event health 3 30
 event health -3 30
 event health 5 15
 event health -5 15
 event health full 10
 
-# ---- 饱食度事件 hunger events ----
+# ---- hunger events ----
 event hunger 100 15
 event hunger -100 15
 event hunger 300 10

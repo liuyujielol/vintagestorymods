@@ -1,16 +1,25 @@
-# mediocre.txt - 普通奖励 / mediocre reward (three turnips)
+# mediocre.txt - Reward table for the mediocre outcome (three turnips).
 #
-# 每行一条奖励，空行和以 # 开头的注释会被忽略：
-#   item   <物品代码> [数量=1] [权重=1] [属性=值 ...]
-#   block  <方块代码> [数量=1] [权重=1] [属性=值 ...]
-#   entity <生物代码> [数量=1] [权重=1]
-# 本文件接受 item、block、entity。
+# Purpose:
+#   Defines the reward pool used when the slot machine stops on the mediocre
+#   symbol combination.
 #
-# 默认内容来自全物品分级参考清单 all-items.txt 的 MEDIOCRE 分节：
-#   除 JACKPOT 之外的全部生存可获得物品/方块，以及陆地被动/中立生物。
-# 共 6911 条（item 3307、block 3440、entity 164）。
-# 原文件中已有条目的数量/权重保持不变，新增条目使用 1/1。
-# 默认列表较大，可在 ModConfig/slotmachine/mediocre.txt 中按需裁剪。
+# Entry format (one entry per line; blank lines and lines starting with # are ignored):
+#   item   <item code> [count=1] [weight=1] [attribute=value ...]
+#   block  <block code> [count=1] [weight=1] [attribute=value ...]
+#   entity <entity code> [count=1] [weight=1]
+#   Item, block and entity entries are allowed in this file.
+#
+# Editing notes:
+#   - Edit ModConfig/slotmachine/mediocre.txt for a world-specific copy, or this
+#     file to change the shipped defaults; restart the world or run
+#     /slotmachine reload after editing.
+#   - Weight controls relative chance within this table. A count of 1 on a
+#     stackable item/block is randomized to 1-32 per roll; any other count is
+#     dispensed exactly as written.
+#   - This default list is large; trim it in the ModConfig copy if desired.
+#   - Keep one entry per line. Invalid lines are reported and skipped without
+#     discarding valid entries.
 
 # ---- items (3307) ----
 item game:agedfirewood 1 1
@@ -2960,13 +2969,13 @@ item game:redmeat-cooked 1 1
 item game:redmeat-cured 1 1
 item game:redmeat-raw 1 1
 item game:redmeat-vintage 1 1
-item game:refractorybrick-fired-tier1 1 1
-item game:refractorybrick-fired-tier2 1 1
-item game:refractorybrick-fired-tier3 1 1
-item game:refractorybrick-raw-tier1 1 1
-item game:refractorybrick-raw-tier2 1 1
-item game:refractorybrick-raw-tier3 1 1
-item game:resin 1 1
+item game:refractorybrick-fired-tier1 64 1
+item game:refractorybrick-fired-tier2 64 1
+item game:refractorybrick-fired-tier3 64 1
+item game:refractorybrick-raw-tier1 64 1
+item game:refractorybrick-raw-tier2 64 1
+item game:refractorybrick-raw-tier3 64 1
+item game:resin 8 1
 item game:returnbase-returnbasebottom 1 1
 item game:returnbase-returnbaseend 1 1
 item game:returnbase-returnbasetop 1 1
@@ -3321,7 +3330,7 @@ item game:wrench-copper 1 1
 item game:wrench-gold 1 1
 item game:wrench-silver 1 1
 
-# ---- blocks (3440) ----
+# ---- blocks (3433) ----
 block game:agedstonebricks-andesite 1 1
 block game:agedstonebricks-basalt 1 1
 block game:agedstonebricks-bauxite 1 1
@@ -5532,20 +5541,13 @@ block game:reefstructure-green 1 1
 block game:reefstructure-red 1 1
 block game:reefstructure-tan 1 1
 block game:reefstructure-yellow 1 1
-block game:refractorybrickgrating-damaged-fire 1 1
-block game:refractorybrickgrating-damaged-tier1 1 1
-block game:refractorybrickgrating-damaged-tier2 1 1
-block game:refractorybrickgrating-damaged-tier3 1 1
 block game:refractorybrickgrating-good-fire 1 1
 block game:refractorybrickgrating-good-tier1 1 1
 block game:refractorybrickgrating-good-tier2 1 1
 block game:refractorybrickgrating-good-tier3 1 1
-block game:refractorybricks-damaged-tier1 1 1
-block game:refractorybricks-damaged-tier2 1 1
-block game:refractorybricks-damaged-tier3 1 1
-block game:refractorybricks-good-tier1 1 1
-block game:refractorybricks-good-tier2 1 1
-block game:refractorybricks-good-tier3 1 1
+block game:refractorybricks-good-tier1 64 1
+block game:refractorybricks-good-tier2 64 1
+block game:refractorybricks-good-tier3 64 1
 block game:resonator-north 1 1
 block game:riftward 1 1
 block game:rock-andesite 1 1

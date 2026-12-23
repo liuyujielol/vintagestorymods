@@ -8,15 +8,19 @@
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <!-- Test projects and their obj/ folders are not part of the mod assembly. -->
     <DefaultItemExcludes>$(DefaultItemExcludes);test/**</DefaultItemExcludes>
-    <Version>1.1.15</Version>
-    <AssemblyVersion>1.1.15.0</AssemblyVersion>
-    <FileVersion>1.1.15.0</FileVersion>
+    <Version>1.2.0</Version>
+    <AssemblyVersion>1.2.0.0</AssemblyVersion>
+    <FileVersion>1.2.0.0</FileVersion>
 
     <!--
       Path to a Vintage Story 1.22.8 installation (the folder that contains VintagestoryAPI.dll).
       Override on the command line or via environment variable:
         dotnet build -c Release -p:VintagestoryDir=/path/to/vintagestory
     -->
+    <VintagestoryDir Condition="'$(VintagestoryDir)' == '' and Exists('$(MSBuildThisFileDirectory)../vintagestory/VintagestoryAPI.dll')">$(MSBuildThisFileDirectory)../vintagestory</VintagestoryDir>
+    <VintagestoryDir Condition="'$(VintagestoryDir)' == '' and Exists('/opt/vintagestory/VintagestoryAPI.dll')">/opt/vintagestory</VintagestoryDir>
+    <VintagestoryDir Condition="'$(VintagestoryDir)' == '' and Exists('/opt/vintagestory-server/VintagestoryAPI.dll')">/opt/vintagestory-server</VintagestoryDir>
+    <VintagestoryDir Condition="'$(VintagestoryDir)' == '' and Exists('/opt/vintagestory-server-1.22.8/VintagestoryAPI.dll')">/opt/vintagestory-server-1.22.8</VintagestoryDir>
     <VintagestoryDir Condition="'$(VintagestoryDir)' == ''">$(MSBuildThisFileDirectory)../vintagestory</VintagestoryDir>
     <ModDistDir>$(MSBuildThisFileDirectory)dist/slotmachine</ModDistDir>
   </PropertyGroup>

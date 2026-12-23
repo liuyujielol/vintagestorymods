@@ -1,16 +1,23 @@
-# jackpot.txt - 高级奖励 / high reward (three temporal gears)
+# jackpot.txt - Reward table for the jackpot outcome (three temporal gears).
 #
-# 每行一条奖励，空行和以 # 开头的注释会被忽略：
-#   item  <物品代码> [数量=1] [权重=1] [属性=值 ...]
-#   block <方块代码> [数量=1] [权重=1] [属性=值 ...]
-# 本文件只接受 item、block。
+# Purpose:
+#   Defines the reward pool used when the slot machine stops on the jackpot
+#   symbol combination.
 #
-# 默认内容来自全物品分级参考清单 all-items.txt 的 JACKPOT 分节：
-#   金属等级 >= 2 的装备/武器/工具、铁砧、提灯，
-#   并包含时空齿轮、宝石、Jonas 部件/装配体、夜视装备、黑卫/遗民完好护甲、
-#   黑卫/遗民武器与盾牌、helvehammer 等稀有物品。
-# 共 248 条。原文件中已有条目的数量/权重保持不变，新增条目使用 1/1。
-# 游戏内请编辑 ModConfig/slotmachine/jackpot.txt；修改后重启或 /slotmachine reload。
+# Entry format (one entry per line; blank lines and lines starting with # are ignored):
+#   item  <item code> [count=1] [weight=1] [attribute=value ...]
+#   block <block code> [count=1] [weight=1] [attribute=value ...]
+#   Only item and block entries are allowed in this file.
+#
+# Editing notes:
+#   - Edit ModConfig/slotmachine/jackpot.txt for a world-specific copy, or this
+#     file to change the shipped defaults; restart the world or run
+#     /slotmachine reload after editing.
+#   - Weight controls relative chance within this table. A count of 1 on a
+#     stackable item/block is randomized to 1-32 per roll; any other count is
+#     dispensed exactly as written.
+#   - Keep one entry per line. Invalid lines are reported and skipped without
+#     discarding valid entries.
 
 # ---- items (228) ----
 item game:gear-rusty 100 1

@@ -27,17 +27,19 @@
 #   entity <实体代码> [数量] [权重]
 #   event  health <数值|full> [权重]
 #   event  hunger <数值|full> [权重]
+# 数量为 1 且物品/方块可堆叠（最大堆叠数 > 1）时，实际发放数量会随机为 1~32；
+# 写成大于 1 的固定数量可避免随机（例如耐火砖 64、树脂 8）。
 # 行尾 # 后面是英文显示名和/或中文说明；奖励解析器会把行尾 # 当注释。
 # 除提灯属性变体外，行内省略数量/权重，表示使用奖励列表默认值 1/1。
 # 提灯属性变体必须带 material/lining/glass，因此写成 block ... 1 1 material=... lining=plain glass=quartz。
 #
 # 分节与数量:
 #   JACKPOT       items=228 blocks=20
-#   MEDIOCRE      items=3307 blocks=3440 entities=164
+#   MEDIOCRE      items=3307 blocks=3433 entities=164
 #   OOPS          entities=43
 #   RANDOM        events=10
 #   NOT_REWARD    items=111 blocks=2 entities=485（全部行首 #）
-#   UNOBTAINABLE  items=823 blocks=989 entities=128（全部行首 #）
+#   UNOBTAINABLE  items=823 blocks=996 entities=128（全部行首 #）
 #
 # 分档规则（建议初稿）:
 #   JACKPOT    = 原高级奖励（金属等级 ≥ 2 的工具/武器/装备、铁砧、提灯）+
@@ -3629,7 +3631,7 @@ item game:wormgrunter    # Worm grunting stick
 item game:wrench-copper    # Copper wrench
 item game:wrench-gold    # Gold wrench
 item game:wrench-silver    # Silver wrench
-# ---- blocks (3440) ----
+# ---- blocks (3433) ----
 block game:agedstonebricks-andesite    # Aged andesite ashlar blocks
 block game:agedstonebricks-basalt    # Aged basalt ashlar blocks
 block game:agedstonebricks-bauxite    # Aged bauxite ashlar blocks
@@ -5840,17 +5842,10 @@ block game:reefstructure-green    # Coral structure (green)
 block game:reefstructure-red    # Coral structure (red)
 block game:reefstructure-tan    # Coral structure (tan)
 block game:reefstructure-yellow    # Coral structure (yellow)
-block game:refractorybrickgrating-damaged-fire    # Damaged fireclay brick grating
-block game:refractorybrickgrating-damaged-tier1    # Damaged refractory brick grating (Tier 1)
-block game:refractorybrickgrating-damaged-tier2    # Damaged refractory brick grating (Tier 2)
-block game:refractorybrickgrating-damaged-tier3    # Damaged refractory brick grating (Tier 3)
 block game:refractorybrickgrating-good-fire    # Fireclay brick grating
 block game:refractorybrickgrating-good-tier1    # Refractory brick grating (Tier 1)
 block game:refractorybrickgrating-good-tier2    # Refractory brick grating (Tier 2)
 block game:refractorybrickgrating-good-tier3    # Refractory brick grating (Tier 3)
-block game:refractorybricks-damaged-tier1    # Damaged refractory bricks (Tier 1)
-block game:refractorybricks-damaged-tier2    # Damaged refractory bricks (Tier 2)
-block game:refractorybricks-damaged-tier3    # Damaged refractory bricks (Tier 3)
 block game:refractorybricks-good-tier1    # Refractory bricks (Tier 1)
 block game:refractorybricks-good-tier2    # Refractory bricks (Tier 2)
 block game:refractorybricks-good-tier3    # Refractory bricks (Tier 3)
@@ -8731,7 +8726,7 @@ event hunger full 5
 # item game:workitem-tin    # Work item (Tin)
 # item game:workitem-tinbronze    # Work item (Tin bronze)
 # item game:workitem-zinc    # Work item (Zinc)
-# ---- blocks (989) ----
+# ---- blocks (996) ----
 # block game:commandblock-normal    # Command block — 元数据/开发/命令方块
 # block game:conditionalblock-east    # Conditional logic block — 元数据/开发/命令方块
 # block game:creativeblock-0    # Creativeblock (0) — 创造/测试方块
@@ -9721,6 +9716,13 @@ event hunger full 5
 # block game:woodenaxlehub-iron-ud    # Wooden axle with small 4-way iron hub
 # block game:woodenaxlehub-meteoriciron-ud    # Wooden axle with small 4-way meteoric iron hub
 # block game:woodenaxlehub-steel-ud    # Wooden axle with small 4-way steel hub
+# block game:refractorybrickgrating-damaged-fire    # Damaged fireclay brick grating — 损坏状态方块（replaceable，不可作为奖励）
+# block game:refractorybrickgrating-damaged-tier1    # Damaged refractory brick grating (Tier 1) — 损坏状态方块（replaceable，不可作为奖励）
+# block game:refractorybrickgrating-damaged-tier2    # Damaged refractory brick grating (Tier 2) — 损坏状态方块（replaceable，不可作为奖励）
+# block game:refractorybrickgrating-damaged-tier3    # Damaged refractory brick grating (Tier 3) — 损坏状态方块（replaceable，不可作为奖励）
+# block game:refractorybricks-damaged-tier1    # Damaged refractory bricks (Tier 1) — 损坏状态方块（replaceable，不可作为奖励）
+# block game:refractorybricks-damaged-tier2    # Damaged refractory bricks (Tier 2) — 损坏状态方块（replaceable，不可作为奖励）
+# block game:refractorybricks-damaged-tier3    # Damaged refractory bricks (Tier 3) — 损坏状态方块（replaceable，不可作为奖励）
 # ---- entities (128) ----
 # entity game:animalbot-bear-brown-adult-male    # 开发/测试实体（仅创造或调试用）
 # entity game:animalbot-bell    # 开发/测试实体（仅创造或调试用）

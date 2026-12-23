@@ -5,7 +5,6 @@ using Vintagestory.API.Common;
 using Vintagestory.API.Common.Entities;
 using Vintagestory.API.MathTools;
 using Vintagestory.API.Server;
-using Vintagestory.GameContent;
 
 namespace SlotMachine.Rewards
 {
@@ -17,10 +16,12 @@ namespace SlotMachine.Rewards
     public sealed class SlotMachineRewardService
     {
         private readonly ICoreServerAPI sapi;
+        private readonly RandomEventService randomEvents;
 
         public SlotMachineRewardService(ICoreServerAPI sapi)
         {
             this.sapi = sapi ?? throw new ArgumentNullException(nameof(sapi));
+            randomEvents = new RandomEventService(sapi);
         }
 
         private sealed class RewardFeedback
@@ -91,7 +92,7 @@ namespace SlotMachine.Rewards
                     break;
 
                 case SlotOutcome.Mixed:
-                    ApplyRandomEvent(player, tables.Random);
+                    randomEvents.Apply(player, tables.Random);
                     break;
             }
         }
@@ -105,7 +106,7 @@ namespace SlotMachine.Rewards
                 return;
             }
 
-            RewardEntry entry = PickWeighted(table.Entries, e => e.Weight, sapi.World.Rand);
+            RewardEntry entry = WeightedPicker.Pick(table.Entries, e => e.Weight, sapi.World.Rand);
             if (entry == null)
             {
                 sapi.Logger.Warning("[slotmachine] reward list '" + table.FileName + "' has no entry with a positive weight");
@@ -162,8 +163,12 @@ namespace SlotMachine.Rewards
                 return;
             }
 
-            int total = Math.Max(1, entry.Count);
+            int configuredTotal = Math.Max(1, entry.Count);
             int maxStack = Math.Max(1, collectible.MaxStackSize);
+            int total = RewardQuantity.Resolve(configuredTotal, maxStack, sapi.World.Rand);
+            sapi.Logger.Notification("[slotmachine] dispensing " + entry.Code + " x" + total +
+                                     " (configured " + configuredTotal + ", max stack " + maxStack + ")");
+
             ItemStack nameStack = CreateStack(collectible, 1, entry.Attributes);
             string itemName = nameStack.GetName();
 
@@ -252,167 +257,6 @@ namespace SlotMachine.Rewards
             }
         }
 
-        private void ApplyRandomEvent(IPlayer player, RewardTable table)
-        {
-            if (table == null || table.Events.Count == 0)
-            {
-                sapi.Logger.Warning("[slotmachine] random event list '" + (table?.FileName ?? "?") + "' has no usable events");
-                Notify(player, "msg-random-event-error");
-                return;
-            }
-
-            RandomEventEntry randomEvent = PickWeighted(table.Events, e => e.Weight, sapi.World.Rand);
-            if (randomEvent == null)
-            {
-                sapi.Logger.Warning("[slotmachine] random event list '" + table.FileName + "' has no event with a positive weight");
-                Notify(player, "msg-random-event-error");
-                return;
-            }
-
-            if (player?.Entity == null)
-            {
-                sapi.Logger.Notification("[slotmachine] random event skipped, player is offline");
-                return;
-            }
-
-            switch (randomEvent.Type)
-            {
-                case RandomEventType.Health:
-                    ApplyHealthEvent(player, randomEvent);
-                    return;
-                case RandomEventType.Hunger:
-                    ApplyHungerEvent(player, randomEvent);
-                    return;
-            }
-
-            sapi.Logger.Warning("[slotmachine] unsupported random event type " + randomEvent.Type);
-        }
-
-        private void ApplyHealthEvent(IPlayer player, RandomEventEntry randomEvent)
-        {
-            if (!TryApplyHealthEventToEntity(player.Entity, randomEvent, out float before, out float after, out float max))
-            {
-                sapi.Logger.Warning("[slotmachine] player has no health behavior, health event skipped");
-                Notify(player, "msg-random-event-error");
-                return;
-            }
-
-            float delta = after - before;
-            if (Math.Abs(delta) < 0.01f)
-            {
-                Notify(player, "msg-health-none");
-            }
-            else if (delta > 0)
-            {
-                Notify(player, "msg-health-up", Math.Round(delta, 1), Math.Round(after, 1), Math.Round(max, 1));
-            }
-            else
-            {
-                Notify(player, "msg-health-down", Math.Round(-delta, 1), Math.Round(after, 1), Math.Round(max, 1));
-            }
-
-            sapi.Logger.Notification("[slotmachine] health event on " + player.PlayerName + ": " +
-                                     before.ToString("0.#") + " -> " + after.ToString("0.#") +
-                                     " (max " + max.ToString("0.#") + ")");
-        }
-
-        private void ApplyHungerEvent(IPlayer player, RandomEventEntry randomEvent)
-        {
-            if (!TryApplyHungerEventToEntity(player.Entity, randomEvent, out float before, out float after, out float max))
-            {
-                sapi.Logger.Warning("[slotmachine] player has no hunger behavior, hunger event skipped");
-                Notify(player, "msg-random-event-error");
-                return;
-            }
-
-            float delta = after - before;
-            if (Math.Abs(delta) < 0.01f)
-            {
-                Notify(player, "msg-hunger-none");
-            }
-            else if (delta > 0)
-            {
-                Notify(player, "msg-hunger-up", Math.Round(delta, 1), Math.Round(after, 1), Math.Round(max, 1));
-            }
-            else
-            {
-                Notify(player, "msg-hunger-down", Math.Round(-delta, 1), Math.Round(after, 1), Math.Round(max, 1));
-            }
-
-            sapi.Logger.Notification("[slotmachine] hunger event on " + player.PlayerName + ": " +
-                                     before.ToString("0.#") + " -> " + after.ToString("0.#") +
-                                     " (max " + max.ToString("0.#") + ")");
-        }
-
-        /// <summary>
-        /// Applies a random event with health semantics to any entity that has the health behavior.
-        /// Public so development tests can verify clamping without a connected client.
-        /// </summary>
-        public static bool TryApplyHealthEventToEntity(
-            Entity entity,
-            RandomEventEntry randomEvent,
-            out float before,
-            out float after,
-            out float max)
-        {
-            before = 0;
-            after = 0;
-            max = 0;
-
-            if (entity == null || randomEvent == null) return false;
-
-            EntityBehaviorHealth health = entity.GetBehavior<EntityBehaviorHealth>();
-            if (health == null) return false;
-
-            max = Math.Max(1f, health.MaxHealth);
-            before = health.Health;
-            float target = randomEvent.Full ? max : before + randomEvent.Value;
-            after = Math.Min(max, Math.Max(1f, target));
-
-            health.Health = after;
-            entity.WatchedAttributes.MarkPathDirty("health");
-            return true;
-        }
-
-        /// <summary>
-        /// Computes the new satiety value for a hunger event, clamped to 0..max.
-        /// Public so development tests can verify the clamping without a connected client.
-        /// </summary>
-        public static float ComputeHungerAfter(float before, float max, RandomEventEntry randomEvent)
-        {
-            float target = randomEvent.Full ? max : before + randomEvent.Value;
-            return Math.Min(max, Math.Max(0f, target));
-        }
-
-        /// <summary>
-        /// Applies a random event with hunger semantics to any entity that has the hunger behavior.
-        /// Public so development tests can verify the behavior without a connected client.
-        /// </summary>
-        public static bool TryApplyHungerEventToEntity(
-            Entity entity,
-            RandomEventEntry randomEvent,
-            out float before,
-            out float after,
-            out float max)
-        {
-            before = 0;
-            after = 0;
-            max = 0;
-
-            if (entity == null || randomEvent == null) return false;
-
-            EntityBehaviorHunger hunger = entity.GetBehavior<EntityBehaviorHunger>();
-            if (hunger == null) return false;
-
-            max = Math.Max(1f, hunger.MaxSaturation);
-            before = hunger.Saturation;
-            after = ComputeHungerAfter(before, max, randomEvent);
-
-            hunger.Saturation = after;
-            entity.WatchedAttributes.MarkPathDirty("hunger");
-            return true;
-        }
-
         private static ItemStack CreateStack(
             CollectibleObject collectible,
             int count,
@@ -434,33 +278,6 @@ namespace SlotMachine.Rewards
         {
             if (string.IsNullOrEmpty(messageKey)) return;
             SlotMachineModSystem.NotifyPlayer(player, messageKey, args);
-        }
-
-        private static T PickWeighted<T>(IList<T> list, System.Func<T, double> weight, Random rand) where T : class
-        {
-            if (list == null || list.Count == 0) return null;
-
-            double total = 0;
-            for (int i = 0; i < list.Count; i++)
-            {
-                total += SafeWeight(weight(list[i]));
-            }
-
-            if (total <= 0) return null;
-
-            double roll = rand.NextDouble() * total;
-            for (int i = 0; i < list.Count; i++)
-            {
-                roll -= SafeWeight(weight(list[i]));
-                if (roll < 0) return list[i];
-            }
-
-            return list[list.Count - 1];
-        }
-
-        private static double SafeWeight(double weight)
-        {
-            return double.IsFinite(weight) && weight > 0 ? weight : 0;
         }
 
         private Vec3d FindSpawnPos(BlockPos machinePos, IPlayer player, bool preferFarFromPlayer, int ordinal)

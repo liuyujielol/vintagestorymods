@@ -1,14 +1,22 @@
-# oops.txt - 灾难奖励 / disaster reward (three locusts)
+# oops.txt - Reward table for the disaster outcome (three locusts).
 #
-# 每行一条奖励，空行和以 # 开头的注释会被忽略：
-#   entity <生物代码> [数量=1] [权重=1]
-# 本文件只接受 entity。
+# Purpose:
+#   Defines the reward pool used when the slot machine stops on the disaster
+#   symbol combination.
 #
-# 默认内容来自全物品分级参考清单 all-items.txt 的 OOPS 分节：
-#   1.22.7 中除 Boss 外的全部敌对生物：
-#   drifter、shiver、bowtorn、locust、bell、beemob、bear、hyena、wolf。
-#   共 43 条；不包含 erel / eidolon 首领、被驯服的 locust-hacked 与 bellmini。
-# 原文件中已有条目的数量/权重保持不变，新增条目使用 1/1。
+# Entry format (one entry per line; blank lines and lines starting with # are ignored):
+#   entity <entity code> [count=1] [weight=1]
+#   Only entity entries are allowed in this file.
+#
+# Editing notes:
+#   - Edit ModConfig/slotmachine/oops.txt for a world-specific copy, or this
+#     file to change the shipped defaults; restart the world or run
+#     /slotmachine reload after editing.
+#   - Weight controls relative chance within this table; count controls how many
+#     creatures are spawned. Entity counts are not randomized (only stackable
+#     item/block rewards are).
+#   - Keep one entry per line. Invalid lines are reported and skipped without
+#     discarding valid entries.
 
 # ---- entities (43) ----
 entity game:bear-black-adult-female 1 1

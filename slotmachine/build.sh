@@ -15,7 +15,7 @@ if [ $# -gt 0 ] && [ "${1#-}" = "$1" ]; then
   shift
 fi
 if [ -z "$GAME_DIR" ]; then
-  for candidate in "$(cd .. && pwd)/vintagestory" "/opt/vintagestory" "/opt/vintagestory-server-1.22.8"; do
+  for candidate in "$(cd .. && pwd)/vintagestory" "/opt/vintagestory" "/opt/vintagestory-server" "/opt/vintagestory-server-1.22.8"; do
     if [ -f "$candidate/VintagestoryAPI.dll" ]; then
       GAME_DIR="$candidate"
       break
