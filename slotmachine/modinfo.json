@@ -1,0 +1,13 @@
+{
+  "type": "code",
+  "modid": "slotmachine",
+  "name": "Slot Machine",
+  "authors": [
+    "skye"
+  ],
+  "description": "A redwood slot machine: right-click with a rusty gear to spin the three reels. High, mediocre and disaster rewards come from editable jackpot.txt, mediocre.txt, oops.txt and random.txt lists; three different symbols trigger a random event. Includes a skyblock world preset whose players receive 500 rusty gears and 32 large wooden trunks on their first join. Outcome weights are configurable too.",
+  "version": "1.1.15",
+  "dependencies": {
+    "game": "1.22.8"
+  }
+}

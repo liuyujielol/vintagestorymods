@@ -1,0 +1,36 @@
+{
+  "playstyles": [
+    {
+      "code": "skyblock",
+      "playListCode": "survival",
+      "langCode": "preset-skyblock",
+      "listOrder": 8,
+      "mods": ["game", "survival", "slotmachine"],
+      "worldType": "skyblock",
+      "worldConfig": {
+        "worldClimate": "realistic",
+        "gameMode": "survival",
+        "temporalStability": "true",
+        "temporalStorms": "sometimes",
+        "graceTimer": "0",
+        "microblockChiseling": "stonewood",
+        "polarEquatorDistance": "100000",
+        "lungCapacity": "40000",
+        "harshWinters": "true",
+        "daysPerMonth": "9",
+        "saplingGrowthRate": "1",
+        "propickNodeSearchRadius": "6",
+        "allowUndergroundFarming": "false",
+        "allowFallingBlocks": "true",
+        "allowFireSpread": "true",
+        "temporalGearRespawnUses": "20",
+        "temporalStormSleeping": "0",
+        "clutterObtainable": "ifrepaired",
+        "worldWidth": "1024",
+        "worldLength": "1024",
+        "spawnRadius": "0"
+      }
+    }
+  ],
+  "worldConfigAttributes": []
+}

@@ -1,0 +1,265 @@
+# jackpot.txt - 高级奖励 / high reward (three temporal gears)
+#
+# 每行一条奖励，空行和以 # 开头的注释会被忽略：
+#   item  <物品代码> [数量=1] [权重=1] [属性=值 ...]
+#   block <方块代码> [数量=1] [权重=1] [属性=值 ...]
+# 本文件只接受 item、block。
+#
+# 默认内容来自全物品分级参考清单 all-items.txt 的 JACKPOT 分节：
+#   金属等级 >= 2 的装备/武器/工具、铁砧、提灯，
+#   并包含时空齿轮、宝石、Jonas 部件/装配体、夜视装备、黑卫/遗民完好护甲、
+#   黑卫/遗民武器与盾牌、helvehammer 等稀有物品。
+# 共 248 条。原文件中已有条目的数量/权重保持不变，新增条目使用 1/1。
+# 游戏内请编辑 ModConfig/slotmachine/jackpot.txt；修改后重启或 /slotmachine reload。
+
+# ---- items (228) ----
+item game:gear-rusty 100 1
+item game:armor-body-antique-blackguard-pristine 1 1
+item game:armor-body-antique-forlorn-pristine 1 1
+item game:armor-body-brigandine-bismuthbronze 1 1
+item game:armor-body-brigandine-blackbronze 1 1
+item game:armor-body-brigandine-iron 1 2
+item game:armor-body-brigandine-meteoriciron 1 2
+item game:armor-body-brigandine-steel 1 3
+item game:armor-body-brigandine-tinbronze 1 1
+item game:armor-body-chain-bismuthbronze 1 1
+item game:armor-body-chain-blackbronze 1 1
+item game:armor-body-chain-iron 1 2
+item game:armor-body-chain-meteoriciron 1 2
+item game:armor-body-chain-steel 1 3
+item game:armor-body-chain-tinbronze 1 1
+item game:armor-body-lamellar-bismuthbronze 1 1
+item game:armor-body-lamellar-blackbronze 1 1
+item game:armor-body-lamellar-tinbronze 1 1
+item game:armor-body-plate-bismuthbronze 1 1
+item game:armor-body-plate-blackbronze 1 1
+item game:armor-body-plate-iron 1 2
+item game:armor-body-plate-meteoriciron 1 2
+item game:armor-body-plate-steel 1 3
+item game:armor-body-plate-tinbronze 1 1
+item game:armor-body-scale-bismuthbronze 1 1
+item game:armor-body-scale-blackbronze 1 1
+item game:armor-body-scale-iron 1 2
+item game:armor-body-scale-meteoriciron 1 2
+item game:armor-body-scale-steel 1 3
+item game:armor-body-scale-tinbronze 1 1
+item game:armor-head-antique-blackguard-pristine 1 1
+item game:armor-head-antique-forlorn-pristine 1 1
+item game:armor-head-brigandine-bismuthbronze 1 1
+item game:armor-head-brigandine-blackbronze 1 1
+item game:armor-head-brigandine-iron 1 2
+item game:armor-head-brigandine-meteoriciron 1 2
+item game:armor-head-brigandine-steel 1 3
+item game:armor-head-brigandine-tinbronze 1 1
+item game:armor-head-chain-bismuthbronze 1 1
+item game:armor-head-chain-blackbronze 1 1
+item game:armor-head-chain-iron 1 2
+item game:armor-head-chain-meteoriciron 1 2
+item game:armor-head-chain-steel 1 3
+item game:armor-head-chain-tinbronze 1 1
+item game:armor-head-lamellar-bismuthbronze 1 1
+item game:armor-head-lamellar-blackbronze 1 1
+item game:armor-head-lamellar-tinbronze 1 1
+item game:armor-head-plate-bismuthbronze 1 1
+item game:armor-head-plate-blackbronze 1 1
+item game:armor-head-plate-iron 1 2
+item game:armor-head-plate-meteoriciron 1 2
+item game:armor-head-plate-steel 1 3
+item game:armor-head-plate-tinbronze 1 1
+item game:armor-head-scale-bismuthbronze 1 1
+item game:armor-head-scale-blackbronze 1 1
+item game:armor-head-scale-iron 1 2
+item game:armor-head-scale-meteoriciron 1 2
+item game:armor-head-scale-steel 1 3
+item game:armor-head-scale-tinbronze 1 1
+item game:armor-legs-antique-blackguard-pristine 1 1
+item game:armor-legs-antique-forlorn-pristine 1 1
+item game:armor-legs-brigandine-bismuthbronze 1 1
+item game:armor-legs-brigandine-blackbronze 1 1
+item game:armor-legs-brigandine-iron 1 2
+item game:armor-legs-brigandine-meteoriciron 1 2
+item game:armor-legs-brigandine-steel 1 3
+item game:armor-legs-brigandine-tinbronze 1 1
+item game:armor-legs-chain-bismuthbronze 1 1
+item game:armor-legs-chain-blackbronze 1 1
+item game:armor-legs-chain-iron 1 2
+item game:armor-legs-chain-meteoriciron 1 2
+item game:armor-legs-chain-steel 1 3
+item game:armor-legs-chain-tinbronze 1 1
+item game:armor-legs-lamellar-bismuthbronze 1 1
+item game:armor-legs-lamellar-blackbronze 1 1
+item game:armor-legs-lamellar-tinbronze 1 1
+item game:armor-legs-plate-bismuthbronze 1 1
+item game:armor-legs-plate-blackbronze 1 1
+item game:armor-legs-plate-iron 1 2
+item game:armor-legs-plate-meteoriciron 1 2
+item game:armor-legs-plate-steel 1 3
+item game:armor-legs-plate-tinbronze 1 1
+item game:armor-legs-scale-bismuthbronze 1 1
+item game:armor-legs-scale-blackbronze 1 1
+item game:armor-legs-scale-iron 1 2
+item game:armor-legs-scale-meteoriciron 1 2
+item game:armor-legs-scale-steel 1 3
+item game:armor-legs-scale-tinbronze 1 1
+item game:axe-felling-bismuthbronze 1 1
+item game:axe-felling-blackbronze 1 1
+item game:axe-felling-iron 1 2
+item game:axe-felling-meteoriciron 1 2
+item game:axe-felling-steel 1 3
+item game:axe-felling-tinbronze 1 1
+item game:blade-blackguard-iron 1 1
+item game:blade-falx-bismuthbronze 1 1
+item game:blade-falx-blackbronze 1 1
+item game:blade-falx-iron 1 2
+item game:blade-falx-meteoriciron 1 2
+item game:blade-falx-steel 1 3
+item game:blade-falx-tinbronze 1 1
+item game:blade-forlorn-iron 1 1
+item game:chisel-bismuthbronze 1 1
+item game:chisel-blackbronze 1 1
+item game:chisel-iron 1 2
+item game:chisel-meteoriciron 1 2
+item game:chisel-steel 1 3
+item game:chisel-tinbronze 1 1
+item game:cleaver-bismuthbronze 1 1
+item game:cleaver-blackbronze 1 1
+item game:cleaver-iron 1 2
+item game:cleaver-meteoriciron 1 2
+item game:cleaver-steel 1 3
+item game:cleaver-tinbronze 1 1
+item game:crowbar-bismuthbronze 1 1
+item game:crowbar-blackbronze 1 1
+item game:crowbar-iron 1 2
+item game:crowbar-meteoriciron 1 2
+item game:crowbar-steel 1 3
+item game:crowbar-tinbronze 1 1
+item game:gear-temporal 1 1
+item game:gem-diamond-rough 1 1
+item game:gem-emerald-rough 1 1
+item game:gem-olivine_peridot-rough 1 1
+item game:hammer-bismuthbronze 1 1
+item game:hammer-blackbronze 1 1
+item game:hammer-iron 1 2
+item game:hammer-meteoriciron 1 2
+item game:hammer-steel 1 3
+item game:hammer-tinbronze 1 1
+item game:helvehammer-bismuthbronze 1 1
+item game:helvehammer-blackbronze 1 1
+item game:helvehammer-iron 1 1
+item game:helvehammer-meteoriciron 1 1
+item game:helvehammer-steel 1 1
+item game:helvehammer-tinbronze 1 1
+item game:hoe-bismuthbronze 1 1
+item game:hoe-blackbronze 1 1
+item game:hoe-iron 1 2
+item game:hoe-meteoriciron 1 2
+item game:hoe-steel 1 3
+item game:hoe-tinbronze 1 1
+item game:jonasframes-gearbox01 1 1
+item game:jonasframes-gearbox02 1 1
+item game:jonasframes-gears01 1 1
+item game:jonasframes-gears02 1 1
+item game:jonasframes-joint01 1 1
+item game:jonasframes-oscillator01 1 1
+item game:jonasframes-spring01 1 1
+item game:jonasparts-connector01 1 1
+item game:jonasparts-cylinder01 1 1
+item game:jonasparts-cylinder02 1 1
+item game:jonasparts-pumphead 1 1
+item game:jonasparts-tank01 1 1
+item game:jonasparts-tank02 1 1
+item game:jonasparts-valve01 1 1
+item game:knife-generic-bismuthbronze 1 1
+item game:knife-generic-blackbronze 1 1
+item game:knife-generic-iron 1 2
+item game:knife-generic-meteoriciron 1 2
+item game:knife-generic-steel 1 3
+item game:knife-generic-tinbronze 1 1
+item game:nightvisiondevice 1 1
+item game:nightvisionupgrades-nightvisionbright 1 1
+item game:nightvisionupgrades-nightvisionlens1 1 1
+item game:nightvisionupgrades-nightvisionlens2 1 1
+item game:nightvisionupgrades-nightvisionpower 1 1
+item game:padlock-bismuthbronze 1 1
+item game:padlock-blackbronze 1 1
+item game:padlock-iron 1 2
+item game:padlock-meteoriciron 1 2
+item game:padlock-steel 1 3
+item game:padlock-tinbronze 1 1
+item game:pickaxe-bismuthbronze 1 1
+item game:pickaxe-blackbronze 1 1
+item game:pickaxe-iron 1 2
+item game:pickaxe-meteoriciron 1 2
+item game:pickaxe-steel 1 3
+item game:pickaxe-tinbronze 1 1
+item game:prospectingpick-bismuthbronze 1 1
+item game:prospectingpick-blackbronze 1 1
+item game:prospectingpick-iron 1 2
+item game:prospectingpick-meteoriciron 1 2
+item game:prospectingpick-steel 1 3
+item game:prospectingpick-tinbronze 1 1
+item game:saw-bismuthbronze 1 1
+item game:saw-blackbronze 1 1
+item game:saw-iron 1 2
+item game:saw-meteoriciron 1 2
+item game:saw-steel 1 3
+item game:saw-tinbronze 1 1
+item game:scythe-bismuthbronze 1 1
+item game:scythe-blackbronze 1 1
+item game:scythe-iron 1 2
+item game:scythe-meteoriciron 1 2
+item game:scythe-steel 1 3
+item game:scythe-tinbronze 1 1
+item game:shears-bismuthbronze 1 1
+item game:shears-blackbronze 1 1
+item game:shears-iron 1 2
+item game:shears-meteoriciron 1 2
+item game:shears-steel 1 3
+item game:shears-tinbronze 1 1
+item game:shield-blackguard 1 1
+item game:shovel-bismuthbronze 1 1
+item game:shovel-blackbronze 1 1
+item game:shovel-iron 1 2
+item game:shovel-meteoriciron 1 2
+item game:shovel-steel 1 3
+item game:shovel-tinbronze 1 1
+item game:spear-generic-bismuthbronze 1 1
+item game:spear-generic-blackbronze 1 1
+item game:spear-generic-iron 1 2
+item game:spear-generic-meteoriciron 1 2
+item game:spear-generic-steel 1 3
+item game:spear-generic-tinbronze 1 1
+item game:tongsmetal-standard-bismuthbronze 1 1
+item game:tongsmetal-standard-blackbronze 1 1
+item game:tongsmetal-standard-iron 1 2
+item game:tongsmetal-standard-meteoriciron 1 2
+item game:tongsmetal-standard-steel 1 3
+item game:tongsmetal-standard-tinbronze 1 1
+item game:wrench-bismuthbronze 1 1
+item game:wrench-blackbronze 1 1
+item game:wrench-iron 1 2
+item game:wrench-meteoriciron 1 2
+item game:wrench-steel 1 3
+item game:wrench-tinbronze 1 1
+
+# ---- blocks (20) ----
+block game:anvil-bismuthbronze 1 1
+block game:anvil-blackbronze 1 1
+block game:anvil-iron 1 2
+block game:anvil-meteoriciron 1 2
+block game:anvil-steel 1 3
+block game:anvil-tinbronze 1 1
+block game:lantern-large-up 1 1 glass=quartz lining=plain material=bismuthbronze
+block game:lantern-large-up 1 1 glass=quartz lining=plain material=blackbronze
+block game:lantern-large-up 1 1 glass=quartz lining=plain material=brass
+block game:lantern-large-up 1 2 glass=quartz lining=plain material=iron
+block game:lantern-large-up 1 2 glass=quartz lining=plain material=meteoriciron
+block game:lantern-large-up 1 3 glass=quartz lining=plain material=steel
+block game:lantern-large-up 1 1 glass=quartz lining=plain material=tinbronze
+block game:lantern-small-up 1 1 glass=quartz lining=plain material=bismuthbronze
+block game:lantern-small-up 1 1 glass=quartz lining=plain material=blackbronze
+block game:lantern-small-up 1 1 glass=quartz lining=plain material=brass
+block game:lantern-small-up 1 2 glass=quartz lining=plain material=iron
+block game:lantern-small-up 1 2 glass=quartz lining=plain material=meteoriciron
+block game:lantern-small-up 1 3 glass=quartz lining=plain material=steel
+block game:lantern-small-up 1 1 glass=quartz lining=plain material=tinbronze

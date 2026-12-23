@@ -1,0 +1,23 @@
+# random.txt - 随机事件 / random events (three different symbols)
+#
+# 格式：event health <数值|full> [权重=1]
+#       event hunger <数值|full> [权重=1]
+#   health: 数值为正表示恢复生命值，为负表示失去生命值；full 表示回满。
+#   生命值始终被限制在 1 到最大生命值之间。
+#   hunger: 数值为正表示恢复饱食度，为负表示减少饱食度；full 表示吃饱。
+#   饱食度始终被限制在 0 到最大饱食度之间（玩家默认上限 1500）。
+# 默认内容与开发参考清单 all-items.txt 的 RANDOM 分节一致；游戏内请编辑 ModConfig/slotmachine/random.txt。
+
+# ---- 生命值事件 health events ----
+event health 3 30
+event health -3 30
+event health 5 15
+event health -5 15
+event health full 10
+
+# ---- 饱食度事件 hunger events ----
+event hunger 100 15
+event hunger -100 15
+event hunger 300 10
+event hunger -300 10
+event hunger full 5

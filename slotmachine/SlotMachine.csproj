@@ -1,0 +1,61 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>SlotMachine</AssemblyName>
+    <RootNamespace>SlotMachine</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <!-- Test projects and their obj/ folders are not part of the mod assembly. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);test/**</DefaultItemExcludes>
+    <Version>1.1.15</Version>
+    <AssemblyVersion>1.1.15.0</AssemblyVersion>
+    <FileVersion>1.1.15.0</FileVersion>
+
+    <!--
+      Path to a Vintage Story 1.22.8 installation (the folder that contains VintagestoryAPI.dll).
+      Override on the command line or via environment variable:
+        dotnet build -c Release -p:VintagestoryDir=/path/to/vintagestory
+    -->
+    <VintagestoryDir Condition="'$(VintagestoryDir)' == ''">$(MSBuildThisFileDirectory)../vintagestory</VintagestoryDir>
+    <ModDistDir>$(MSBuildThisFileDirectory)dist/slotmachine</ModDistDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="VintagestoryAPI">
+      <HintPath>$(VintagestoryDir)/VintagestoryAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="VSEssentials">
+      <HintPath>$(VintagestoryDir)/Mods/VSEssentials.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="VSSurvivalMod">
+      <HintPath>$(VintagestoryDir)/Mods/VSSurvivalMod.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>$(VintagestoryDir)/Lib/Newtonsoft.Json.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ModAssets Include="assets/**/*" />
+    <!-- Developer reference catalog; keep it out of the distributed mod and the zip. -->
+    <ModAssets Remove="assets/slotmachine/config/rewards/all-items.txt" />
+    <!-- Never ship hidden files or editor swap/backup files. -->
+    <ModAssets Remove="assets/**/.*;assets/**/*.swp;assets/**/*.swo;assets/**/*~" />
+  </ItemGroup>
+
+  <Target Name="CopyModFiles" AfterTargets="Build">
+    <!-- dist/slotmachine is generated output: start clean so removed/renamed assets
+         (for example an old texture or the developer-only catalog) never linger in a zip. -->
+    <RemoveDir Directories="$(ModDistDir)" />
+    <MakeDir Directories="$(ModDistDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModDistDir)" />
+    <Copy SourceFiles="$(MSBuildThisFileDirectory)modinfo.json" DestinationFolder="$(ModDistDir)" />
+    <Copy SourceFiles="$(MSBuildThisFileDirectory)worldconfig.json" DestinationFolder="$(ModDistDir)" />
+    <Copy SourceFiles="@(ModAssets)" DestinationFiles="@(ModAssets->'$(ModDistDir)/assets/%(RecursiveDir)%(Filename)%(Extension)')" />
+  </Target>
+</Project>

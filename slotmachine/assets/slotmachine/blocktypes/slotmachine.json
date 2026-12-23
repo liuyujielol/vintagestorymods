@@ -1,0 +1,69 @@
+{
+  "code": "slotmachine",
+  "class": "BlockSlotMachine",
+  "entityClass": "BlockEntitySlotMachine",
+  "entityBehaviors": [
+    { "name": "Animatable" }
+  ],
+  "behaviors": [
+    { "name": "HorizontalOrientable", "properties": { "dropBlockFace": "south" } }
+  ],
+  "variantgroups": [
+    { "code": "side", "loadFromProperties": "abstract/horizontalorientation" }
+  ],
+  "shapeByType": {
+    "*-north": { "base": "block/slotmachine", "rotateY": 180 },
+    "*-east": { "base": "block/slotmachine", "rotateY": 90 },
+    "*-south": { "base": "block/slotmachine", "rotateY": 0 },
+    "*-west": { "base": "block/slotmachine", "rotateY": 270 }
+  },
+  "textures": {
+    "redwood": { "base": "game:block/wood/planks/redwood1" },
+    "redwood2": { "base": "game:block/wood/planks/redwood2" },
+    "redwood4": { "base": "game:block/wood/planks/redwood4" },
+    "bark": { "base": "game:block/wood/bark/redwood" },
+    "metal": { "base": "game:block/metal/tarnished/rusty-iron" },
+    "slot-dark": { "base": "slotmachine:block/slotmachine/slot-dark" },
+    "reel-backdrop": { "base": "slotmachine:block/slotmachine/reel-backdrop" },
+    "symbol-gear": { "base": "slotmachine:block/slotmachine/symbol-gear" },
+    "symbol-turnip": { "base": "slotmachine:block/slotmachine/symbol-turnip" },
+    "symbol-locust": { "base": "slotmachine:block/slotmachine/symbol-locust" },
+    "symbol-rusty-gear": { "base": "slotmachine:block/slotmachine/symbol-rusty-gear" },
+    "leverball": { "base": "slotmachine:block/slotmachine/lever-ball" }
+  },
+  "creativeinventory": { "general": ["*-south"], "decorative": ["*-south"] },
+  "blockmaterial": "Wood",
+  "drawtype": "json",
+  "faceCullMode": "NeverCull",
+  "replaceable": 0,
+  "resistance": 2.5,
+  "maxStackSize": 1,
+  "lightAbsorption": 0,
+  "sidesolid": { "all": false },
+  "sideopaque": { "all": false },
+  "sideao": { "all": false },
+  "emitsideao": { "all": false },
+  "collisionSelectionBox": {
+    "x1": 0.0625, "y1": 0, "z1": 0.1875,
+    "x2": 0.9375, "y2": 1.375, "z2": 0.875
+  },
+  "combustibleProps": {
+    "burnTemperature": 600,
+    "burnDuration": 40
+  },
+  "sounds": {
+    "place": "block/planks",
+    "break": "block/planks",
+    "hit": "block/planks",
+    "walk": "walk/wood"
+  },
+  "materialDensity": 700,
+  "heldTpIdleAnimation": "holdbothhandslarge",
+  "heldRightReadyAnimation": "heldblockready",
+  "heldTpUseAnimation": "twohandplaceblock",
+  "tpHandTransform": {
+    "translation": { "x": -1.7, "y": -0.95, "z": -0.69 },
+    "rotation": { "x": 12, "y": 14, "z": -81 },
+    "scale": 0.3
+  }
+}

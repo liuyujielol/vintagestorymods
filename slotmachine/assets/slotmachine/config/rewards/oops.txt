@@ -1,0 +1,56 @@
+# oops.txt - 灾难奖励 / disaster reward (three locusts)
+#
+# 每行一条奖励，空行和以 # 开头的注释会被忽略：
+#   entity <生物代码> [数量=1] [权重=1]
+# 本文件只接受 entity。
+#
+# 默认内容来自全物品分级参考清单 all-items.txt 的 OOPS 分节：
+#   1.22.7 中除 Boss 外的全部敌对生物：
+#   drifter、shiver、bowtorn、locust、bell、beemob、bear、hyena、wolf。
+#   共 43 条；不包含 erel / eidolon 首领、被驯服的 locust-hacked 与 bellmini。
+# 原文件中已有条目的数量/权重保持不变，新增条目使用 1/1。
+
+# ---- entities (43) ----
+entity game:bear-black-adult-female 1 1
+entity game:bear-black-adult-male 1 1
+entity game:bear-brown-adult-female 1 1
+entity game:bear-brown-adult-male 1 1
+entity game:bear-panda-adult-female 1 1
+entity game:bear-panda-adult-male 1 1
+entity game:bear-polar-adult-female 1 1
+entity game:bear-polar-adult-male 1 1
+entity game:bear-sun-adult-female 1 1
+entity game:bear-sun-adult-male 1 1
+entity game:beemob 1 1
+entity game:bell-normal 1 1
+entity game:bowtorn-corrupt 1 1
+entity game:bowtorn-deep 1 1
+entity game:bowtorn-gearfoot 1 1
+entity game:bowtorn-nightmare 1 1
+entity game:bowtorn-surface 1 1
+entity game:bowtorn-tainted 1 1
+entity game:drifter-corrupt 1 1
+entity game:drifter-deep 1 1
+entity game:drifter-double-headed 1 1
+entity game:drifter-nightmare 1 1
+entity game:drifter-normal 1 1
+entity game:drifter-tainted 1 1
+entity game:hyena-spotted-adult-female 1 1
+entity game:hyena-spotted-adult-male 1 1
+entity game:hyena-spotted-baby-female 1 1
+entity game:hyena-spotted-baby-male 1 1
+entity game:locust-bronze 1 1
+entity game:locust-corrupt 1 1
+entity game:locust-corrupt-sawblade 1 1
+entity game:shiver-bellhead 1 1
+entity game:shiver-corrupt 1 1
+entity game:shiver-deep 1 1
+entity game:shiver-deepsplit 1 1
+entity game:shiver-nightmare 1 1
+entity game:shiver-stilt 1 1
+entity game:shiver-surface 1 1
+entity game:shiver-tainted 1 1
+entity game:wolf-eurasian-adult-female 1 1
+entity game:wolf-eurasian-adult-male 1 1
+entity game:wolf-eurasian-baby-female 1 1
+entity game:wolf-eurasian-baby-male 1 1
