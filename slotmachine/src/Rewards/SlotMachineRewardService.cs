@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using SlotMachine.Items;
 using Vintagestory.API.Common;
 using Vintagestory.API.Common.Entities;
 using Vintagestory.API.MathTools;
@@ -37,8 +38,10 @@ namespace SlotMachine.Rewards
         private static readonly RewardFeedback JackpotFeedback = new RewardFeedback
         {
             ItemMessageKey = "msg-high-reward",
+            EntityMessageKey = "msg-trader-arrived",
             EmptyMessageKey = "msg-reward-error",
             ItemFailureMessageKey = "msg-reward-error",
+            EntityFailureMessageKey = "msg-creature-failed",
             PreferFarFromPlayer = false
         };
 
@@ -185,7 +188,7 @@ namespace SlotMachine.Rewards
                 }
 
                 // Offline player or full inventory: dispense the rest in front of the machine.
-                Vec3d dropPos = FindDropPos(machinePos);
+                Vec3d dropPos = ItemDelivery.FindDropPos(sapi.World, machinePos);
                 while (remaining > 0)
                 {
                     int dropCount = Math.Min(remaining, maxStack);
@@ -220,22 +223,28 @@ namespace SlotMachine.Rewards
 
             int wanted = Math.Max(1, entry.Count);
             int spawned = 0;
+            string lastSpawnCode = entry.Code;
+            Vec3d lastSpawnPos = null;
 
             for (int i = 0; i < wanted; i++)
             {
                 try
                 {
-                    Entity entity = sapi.World.ClassRegistry.CreateEntity(type);
+                    Vec3d pos = FindSpawnPos(machinePos, player, feedback.PreferFarFromPlayer, i);
+                    EntityProperties spawnType = ResolveEntityType(entry.Code, type, pos, out string spawnCode);
+                    lastSpawnCode = spawnCode;
+
+                    Entity entity = sapi.World.ClassRegistry.CreateEntity(spawnType);
                     if (entity == null)
                     {
-                        sapi.Logger.Warning("[slotmachine] could not create entity '" + entry.Code + "'");
+                        sapi.Logger.Warning("[slotmachine] could not create entity '" + spawnCode + "'");
                         break;
                     }
 
-                    Vec3d pos = FindSpawnPos(machinePos, player, feedback.PreferFarFromPlayer, i);
                     entity.Pos.SetPos(pos);
                     entity.Pos.Yaw = (float)(sapi.World.Rand.NextDouble() * 360);
                     sapi.World.SpawnEntity(entity);
+                    lastSpawnPos = pos;
                     spawned++;
                 }
                 catch (Exception e)
@@ -247,14 +256,54 @@ namespace SlotMachine.Rewards
 
             if (spawned > 0)
             {
-                sapi.Logger.Notification("[slotmachine] spawned " + entry.Code + " x" + spawned +
-                                         " near " + machinePos);
+                sapi.Logger.Notification("[slotmachine] spawned " + lastSpawnCode + " x" + spawned +
+                                         " near " + machinePos + " at " + lastSpawnPos);
                 Notify(player, feedback.EntityMessageKey);
             }
             else
             {
                 Notify(player, feedback.EntityFailureMessageKey);
             }
+        }
+
+        /// <summary>
+        /// Resolves traders to a random gender and the climate variant matching the
+        /// spawn position. Non-trader entities keep their configured type.
+        /// </summary>
+        private EntityProperties ResolveEntityType(string configuredCode, EntityProperties configuredType, Vec3d pos, out string spawnCode)
+        {
+            spawnCode = configuredCode;
+            if (!TraderSpawnCodes.IsTraderCode(configuredCode)) return configuredType;
+
+            try
+            {
+                BlockPos blockPos = new BlockPos(
+                    (int)Math.Floor(pos.X),
+                    (int)Math.Floor(pos.Y),
+                    (int)Math.Floor(pos.Z));
+                ClimateCondition climate = sapi.World.BlockAccessor.GetClimateAt(blockPos, EnumGetClimateMode.NowValues);
+                float temperature = climate?.Temperature ?? 4f;
+                float rainfall = climate?.Rainfall ?? 0f;
+
+                if (TraderSpawnCodes.TryResolveVariant(configuredCode, temperature, rainfall, sapi.World.Rand, out string variantCode))
+                {
+                    EntityProperties variant = sapi.World.GetEntityType(new AssetLocation(variantCode));
+                    if (variant != null)
+                    {
+                        spawnCode = variantCode;
+                        return variant;
+                    }
+
+                    sapi.Logger.Warning("[slotmachine] resolved trader variant '" + variantCode +
+                                        "' does not exist, using '" + configuredCode + "'");
+                }
+            }
+            catch (Exception e)
+            {
+                sapi.Logger.Warning("[slotmachine] could not resolve trader variant for '" + configuredCode + "': " + e.Message);
+            }
+
+            return configuredType;
         }
 
         private static ItemStack CreateStack(
@@ -282,7 +331,7 @@ namespace SlotMachine.Rewards
 
         private Vec3d FindSpawnPos(BlockPos machinePos, IPlayer player, bool preferFarFromPlayer, int ordinal)
         {
-            List<Vec3d> candidates = FindGroundCandidates(machinePos);
+            List<Vec3d> candidates = ItemDelivery.FindGroundCandidates(sapi.World, machinePos);
             if (candidates.Count == 0)
             {
                 // Fall back to the block above the machine.
@@ -301,49 +350,17 @@ namespace SlotMachine.Rewards
                 });
             }
 
-            return candidates[ordinal % candidates.Count];
-        }
-
-        private Vec3d FindDropPos(BlockPos machinePos)
-        {
-            List<Vec3d> candidates = FindGroundCandidates(machinePos);
-            return candidates.Count > 0
-                ? candidates[0]
-                : new Vec3d(machinePos.X + 0.5, machinePos.Y + 1.5, machinePos.Z + 0.5);
-        }
-
-        private List<Vec3d> FindGroundCandidates(BlockPos origin)
-        {
-            List<Vec3d> candidates = new List<Vec3d>();
-            IBlockAccessor ba = sapi.World.BlockAccessor;
-
-            for (int dx = -3; dx <= 3; dx++)
+            // Prefer a free spot so large entities (for example traders) do not spawn
+            // inside the player or another creature.
+            candidates.RemoveAll(c => sapi.World.GetEntitiesAround(c, 1.0f, 2.0f,
+                e => e.Alive && !(e is EntityItem)).Length > 0);
+            if (candidates.Count > 0)
             {
-                for (int dz = -3; dz <= 3; dz++)
-                {
-                    if (dx == 0 && dz == 0) continue;
-                    if (dx * dx + dz * dz > 9) continue;
-
-                    BlockPos p = origin.AddCopy(dx, 0, dz);
-                    Block here = ba.GetBlock(p);
-                    if (!IsAirOrReplaceable(here)) continue;
-
-                    Block above = ba.GetBlock(p.UpCopy());
-                    if (!IsAirOrReplaceable(above)) continue;
-
-                    Block below = ba.GetBlock(p.DownCopy());
-                    if (below == null || below.Id == 0 || below.Replaceable >= 500) continue;
-
-                    candidates.Add(new Vec3d(p.X + 0.5, p.Y + 0.02, p.Z + 0.5));
-                }
+                return candidates[ordinal % candidates.Count];
             }
 
-            return candidates;
+            return new Vec3d(machinePos.X + 0.5, machinePos.Y + 1.5, machinePos.Z + 0.5);
         }
 
-        private static bool IsAirOrReplaceable(Block block)
-        {
-            return block == null || block.Id == 0 || block.Replaceable >= 500;
-        }
     }
 }

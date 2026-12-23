@@ -4,6 +4,8 @@ using System.IO;
 using System.Text;
 using Newtonsoft.Json.Linq;
 using SlotMachine.Animation;
+using SlotMachine.Blocks;
+using SlotMachine.Interaction;
 using SlotMachine.Rewards;
 using Vintagestory.API.Common;
 using Vintagestory.API.Config;
@@ -43,6 +45,7 @@ namespace SlotMachine
         public SlotMachineConfig Config { get; private set; }
         public SlotMachineRewardTables RewardTables { get; private set; }
         public string RewardListDirectory { get; private set; }
+        public ExchangeService ExchangeService { get; private set; }
 
         public static IReadOnlyList<string> SpinAnimationCodes => SpinAnimation.Codes;
 
@@ -71,6 +74,7 @@ namespace SlotMachine
             WarnAboutLegacyConfigFields();
 
             rewardService = new SlotMachineRewardService(api);
+            ExchangeService = new ExchangeService(api);
             RewardListDirectory = ResolveRewardListDirectory(api);
             RewardTables = LoadRewardTables();
             RegisterCommands(api);
@@ -82,6 +86,20 @@ namespace SlotMachine
             {
                 sapi.Logger.Warning("[slotmachine] all outcome weights are <= 0 or invalid, using an even spread");
                 cfg.WeightThreeGears = cfg.WeightThreeTurnips = cfg.WeightThreeLocusts = cfg.WeightMixed = 1;
+            }
+
+            if (cfg.RedmeatGears < 0)
+            {
+                sapi.Logger.Warning("[slotmachine] RedmeatGears is negative, using default " +
+                                    ExchangeRules.DefaultRedmeatGears);
+                cfg.RedmeatGears = ExchangeRules.DefaultRedmeatGears;
+            }
+
+            if (cfg.BushmeatGears < 0)
+            {
+                sapi.Logger.Warning("[slotmachine] BushmeatGears is negative, using default " +
+                                    ExchangeRules.DefaultBushmeatGears);
+                cfg.BushmeatGears = ExchangeRules.DefaultBushmeatGears;
             }
         }
 

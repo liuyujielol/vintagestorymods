@@ -3330,7 +3330,7 @@ item game:wrench-copper 1 1
 item game:wrench-gold 1 1
 item game:wrench-silver 1 1
 
-# ---- blocks (3433) ----
+# ---- blocks (3430) ----
 block game:agedstonebricks-andesite 1 1
 block game:agedstonebricks-basalt 1 1
 block game:agedstonebricks-bauxite 1 1
@@ -4118,7 +4118,6 @@ block game:daub-tan-wattle 1 1
 block game:daub-yellow-cracked 1 1
 block game:daub-yellow-normal 1 1
 block game:daub-yellow-wattle 1 1
-block game:deadcrop 1 1
 block game:debarkedlog-acacia-ud 1 1
 block game:debarkedlog-aged-ud 1 1
 block game:debarkedlog-baldcypress-ud 1 1
@@ -5385,7 +5384,6 @@ block game:paperlantern-on 1 1
 block game:peat-none 1 1
 block game:peat-verysparse 1 1
 block game:peatbrick 1 1
-block game:pie-raw 1 1
 block game:pineapple 1 1
 block game:planks-acacia-ud 1 1
 block game:planks-aged-ud 1 1
@@ -5593,7 +5591,6 @@ block game:rockpolished-shale 1 1
 block game:rockpolished-slate 1 1
 block game:rockpolished-suevite 1 1
 block game:rockpolished-whitemarble 1 1
-block game:rocktyped-rubble-free 1 1
 block game:rottenlog-east 1 1
 block game:rottenlog-mid 1 1
 block game:rottenlog-stump 1 1

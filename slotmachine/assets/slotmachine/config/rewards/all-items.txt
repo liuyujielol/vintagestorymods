@@ -34,16 +34,17 @@
 # 提灯属性变体必须带 material/lining/glass，因此写成 block ... 1 1 material=... lining=plain glass=quartz。
 #
 # 分节与数量:
-#   JACKPOT       items=228 blocks=20
-#   MEDIOCRE      items=3307 blocks=3433 entities=164
+#   JACKPOT       items=228 blocks=20 entities=9
+#   MEDIOCRE      items=3307 blocks=3430 entities=164
 #   OOPS          entities=43
 #   RANDOM        events=10
-#   NOT_REWARD    items=111 blocks=2 entities=485（全部行首 #）
+#   NOT_REWARD    items=111 blocks=4 entities=431（全部行首 #）
 #   UNOBTAINABLE  items=823 blocks=996 entities=128（全部行首 #）
 #
 # 分档规则（建议初稿）:
 #   JACKPOT    = 原高级奖励（金属等级 ≥ 2 的工具/武器/装备、铁砧、提灯）+
-#                时空齿轮、宝石、Jonas 部件/装配体、夜视装备、黑卫/遗民稀有装备、helvehammer
+#                时空齿轮、宝石、Jonas 部件/装配体、夜视装备、黑卫/遗民稀有装备、helvehammer +
+#                9 种商人（生成时随机性别，并按生成位置气候选择 cold/temperate/desert 外观）
 #   MEDIOCRE   = 其余生存可获得的物品/方块 + 陆地被动/中立生物实体
 #   OOPS       = 敌对生物实体（drifter/shiver/bowtorn/locust/bell/beemob/bear/hyena/wolf，不含 Boss）
 #   RANDOM     = 随机事件（生命值与饱食度事件）
@@ -64,6 +65,8 @@
 #   - 两个基础提灯代码（lantern-small-up / lantern-large-up）本身需要属性才能形成有效物品，
 #     单独放在 NOT_REWARD 分节并注释。
 #   - 本清单未改动物品数量/权重；JACKPOT 的现有权重仍保留在 jackpot.txt 中，若要自动重建奖励表需另行处理。
+#   - 9 种商人已从 NOT_REWARD 移入 JACKPOT 分节；奖励表只需写 male/temperate 变体，
+#     生成时由模组按上述规则随机性别并替换气候。
 # ============================================================================
 
 # ============================================================================
@@ -319,6 +322,16 @@ block game:lantern-small-up 1 1 material=iron lining=plain glass=quartz    # Lan
 block game:lantern-small-up 1 1 material=meteoriciron lining=plain glass=quartz    # Lantern (small, meteoriciron) — 高级：金属提灯
 block game:lantern-small-up 1 1 material=steel lining=plain glass=quartz    # Lantern (small, steel) — 高级：金属提灯
 block game:lantern-small-up 1 1 material=tinbronze lining=plain glass=quartz    # Lantern (small, tinbronze) — 高级：金属提灯
+# ---- entities (9) ----
+entity game:trader-male-agriculture-temperate    # Agriculture trader — 高级：商人（生成时随机性别/气候）
+entity game:trader-male-artisan-temperate    # Artisan trader — 高级：商人（生成时随机性别/气候）
+entity game:trader-male-buildmaterials-temperate    # Building materials trader — 高级：商人（生成时随机性别/气候）
+entity game:trader-male-clothing-temperate    # Clothing trader — 高级：商人（生成时随机性别/气候）
+entity game:trader-male-commodities-temperate    # Commodities trader — 高级：商人（生成时随机性别/气候）
+entity game:trader-male-furniture-temperate    # Furniture trader — 高级：商人（生成时随机性别/气候）
+entity game:trader-male-luxuries-temperate    # Luxuries trader — 高级：商人（生成时随机性别/气候）
+entity game:trader-male-survivalgoods-temperate    # Survival goods trader — 高级：商人（生成时随机性别/气候）
+entity game:trader-male-treasurehunter-temperate    # Treasure hunter trader — 高级：商人（生成时随机性别/气候）
 
 # ============================================================================
 # MEDIOCRE 普通奖励
@@ -3631,7 +3644,7 @@ item game:wormgrunter    # Worm grunting stick
 item game:wrench-copper    # Copper wrench
 item game:wrench-gold    # Gold wrench
 item game:wrench-silver    # Silver wrench
-# ---- blocks (3433) ----
+# ---- blocks (3430) ----
 block game:agedstonebricks-andesite    # Aged andesite ashlar blocks
 block game:agedstonebricks-basalt    # Aged basalt ashlar blocks
 block game:agedstonebricks-bauxite    # Aged bauxite ashlar blocks
@@ -4419,7 +4432,6 @@ block game:daub-tan-wattle    # Tan wattle and daub
 block game:daub-yellow-cracked    # Yellow wattle and daub
 block game:daub-yellow-normal    # Yellow wattle and daub
 block game:daub-yellow-wattle    # Yellow wattle and daub
-block game:deadcrop    # Dead crop
 block game:debarkedlog-acacia-ud    # Debarked acacia log
 block game:debarkedlog-aged-ud    # Aged oak debarked log
 block game:debarkedlog-baldcypress-ud    # Debarked bald cypress log
@@ -5686,7 +5698,6 @@ block game:paperlantern-on    # Paper lantern (Lit)
 block game:peat-none    # Peat
 block game:peat-verysparse    # Peat (Sparse grass)
 block game:peatbrick    # Peat brick
-block game:pie-raw    # Empty pie crust
 block game:pineapple    # Pineapple
 block game:planks-acacia-ud    # Acacia planks
 block game:planks-aged-ud    # Aged oak planks
@@ -5894,7 +5905,6 @@ block game:rockpolished-shale    # Shale rock (Polished)
 block game:rockpolished-slate    # Slate rock (Polished)
 block game:rockpolished-suevite    # Suevite rock (Polished)
 block game:rockpolished-whitemarble    # White marble rock (Polished)
-block game:rocktyped-rubble-free
 block game:rottenlog-east    # Rotten tree log
 block game:rottenlog-mid    # Rotten tree log
 block game:rottenlog-stump    # Tree stump
@@ -7409,9 +7419,11 @@ event hunger full 5
 # item game:creature-wolf-eurasian-baby-female    # Wolf pup (female) — 生物物品：可捕捉/拾取/交易获得；建议用对应 entity 条目
 # item game:creature-wolf-eurasian-baby-male    # Wolf pup (male) — 生物物品：可捕捉/拾取/交易获得；建议用对应 entity 条目
 # item game:timeswitch    # Timeswitch ability — 技能能力物品（剧情）
-# ---- blocks (2) ----
+# ---- blocks (4) ----
+# block game:deadcrop    # Dead crop — 作物死亡残留方块，不适合作为奖励
 # block game:lantern-large-up    # 提灯需 material/lining/glass 属性；见提灯属性变体
 # block game:lantern-small-up    # 提灯需 material/lining/glass 属性；见提灯属性变体
+# block game:rocktyped-rubble-free    # Rock rubble (free) — 需要特殊方块状态/属性，暂不作为奖励
 # ---- entities (485) ----
 # entity game:armorstand    # 非生物实体（结构/投掷物/载具/内部实体等）
 # entity game:armorstand-aged    # 非生物实体（结构/投掷物/载具/内部实体等）
@@ -7824,60 +7836,6 @@ event hunger full 5
 # entity game:thrownstone-travertine    # 非生物实体（结构/投掷物/载具/内部实体等）
 # entity game:thrownstone-tuff    # 非生物实体（结构/投掷物/载具/内部实体等）
 # entity game:thrownstone-whitemarble    # 非生物实体（结构/投掷物/载具/内部实体等）
-# entity game:trader-female-agriculture-cold    # Agriculture trader (cold) — NPC/玩家实体
-# entity game:trader-female-agriculture-desert    # Agriculture trader (desert) — NPC/玩家实体
-# entity game:trader-female-agriculture-temperate    # Agriculture trader (temperate) — NPC/玩家实体
-# entity game:trader-female-artisan-cold    # Artisan trader (cold) — NPC/玩家实体
-# entity game:trader-female-artisan-desert    # Artisan trader (desert) — NPC/玩家实体
-# entity game:trader-female-artisan-temperate    # Artisan trader (temperate) — NPC/玩家实体
-# entity game:trader-female-buildmaterials-cold    # Building materials trader (cold) — NPC/玩家实体
-# entity game:trader-female-buildmaterials-desert    # Building materials trader (desert) — NPC/玩家实体
-# entity game:trader-female-buildmaterials-temperate    # Building materials trader (temperate) — NPC/玩家实体
-# entity game:trader-female-clothing-cold    # Clothing trader (cold) — NPC/玩家实体
-# entity game:trader-female-clothing-desert    # Clothing trader (desert) — NPC/玩家实体
-# entity game:trader-female-clothing-temperate    # Clothing trader (temperate) — NPC/玩家实体
-# entity game:trader-female-commodities-cold    # Commodities trader (cold) — NPC/玩家实体
-# entity game:trader-female-commodities-desert    # Commodities trader (desert) — NPC/玩家实体
-# entity game:trader-female-commodities-temperate    # Commodities trader (temperate) — NPC/玩家实体
-# entity game:trader-female-furniture-cold    # Furniture trader (cold) — NPC/玩家实体
-# entity game:trader-female-furniture-desert    # Furniture trader (desert) — NPC/玩家实体
-# entity game:trader-female-furniture-temperate    # Furniture trader (temperate) — NPC/玩家实体
-# entity game:trader-female-luxuries-cold    # Luxuries trader (cold) — NPC/玩家实体
-# entity game:trader-female-luxuries-desert    # Luxuries trader (desert) — NPC/玩家实体
-# entity game:trader-female-luxuries-temperate    # Luxuries trader (temperate) — NPC/玩家实体
-# entity game:trader-female-survivalgoods-cold    # Survival goods trader (cold) — NPC/玩家实体
-# entity game:trader-female-survivalgoods-desert    # Survival goods trader (desert) — NPC/玩家实体
-# entity game:trader-female-survivalgoods-temperate    # Survival goods trader (temperate) — NPC/玩家实体
-# entity game:trader-female-treasurehunter-cold    # Treasure hunter trader (cold) — NPC/玩家实体
-# entity game:trader-female-treasurehunter-desert    # Treasure hunter trader (desert) — NPC/玩家实体
-# entity game:trader-female-treasurehunter-temperate    # Treasure hunter trader (temperate) — NPC/玩家实体
-# entity game:trader-male-agriculture-cold    # Agriculture trader (cold) — NPC/玩家实体
-# entity game:trader-male-agriculture-desert    # Agriculture trader (desert) — NPC/玩家实体
-# entity game:trader-male-agriculture-temperate    # Agriculture trader (temperate) — NPC/玩家实体
-# entity game:trader-male-artisan-cold    # Artisan trader (cold) — NPC/玩家实体
-# entity game:trader-male-artisan-desert    # Artisan trader (desert) — NPC/玩家实体
-# entity game:trader-male-artisan-temperate    # Artisan trader (temperate) — NPC/玩家实体
-# entity game:trader-male-buildmaterials-cold    # Building materials trader (cold) — NPC/玩家实体
-# entity game:trader-male-buildmaterials-desert    # Building materials trader (desert) — NPC/玩家实体
-# entity game:trader-male-buildmaterials-temperate    # Building materials trader (temperate) — NPC/玩家实体
-# entity game:trader-male-clothing-cold    # Clothing trader (cold) — NPC/玩家实体
-# entity game:trader-male-clothing-desert    # Clothing trader (desert) — NPC/玩家实体
-# entity game:trader-male-clothing-temperate    # Clothing trader (temperate) — NPC/玩家实体
-# entity game:trader-male-commodities-cold    # Commodities trader (cold) — NPC/玩家实体
-# entity game:trader-male-commodities-desert    # Commodities trader (desert) — NPC/玩家实体
-# entity game:trader-male-commodities-temperate    # Commodities trader (temperate) — NPC/玩家实体
-# entity game:trader-male-furniture-cold    # Furniture trader (cold) — NPC/玩家实体
-# entity game:trader-male-furniture-desert    # Furniture trader (desert) — NPC/玩家实体
-# entity game:trader-male-furniture-temperate    # Furniture trader (temperate) — NPC/玩家实体
-# entity game:trader-male-luxuries-cold    # Luxuries trader (cold) — NPC/玩家实体
-# entity game:trader-male-luxuries-desert    # Luxuries trader (desert) — NPC/玩家实体
-# entity game:trader-male-luxuries-temperate    # Luxuries trader (temperate) — NPC/玩家实体
-# entity game:trader-male-survivalgoods-cold    # Survival goods trader (cold) — NPC/玩家实体
-# entity game:trader-male-survivalgoods-desert    # Survival goods trader (desert) — NPC/玩家实体
-# entity game:trader-male-survivalgoods-temperate    # Survival goods trader (temperate) — NPC/玩家实体
-# entity game:trader-male-treasurehunter-cold    # Treasure hunter trader (cold) — NPC/玩家实体
-# entity game:trader-male-treasurehunter-desert    # Treasure hunter trader (desert) — NPC/玩家实体
-# entity game:trader-male-treasurehunter-temperate    # Treasure hunter trader (temperate) — NPC/玩家实体
 # entity game:villager-nadiya-female-baker-beata    # NPC/玩家实体
 # entity game:villager-nadiya-female-blacksmith-agnieszka    # NPC/玩家实体
 # entity game:villager-nadiya-female-farmer2-indira    # NPC/玩家实体

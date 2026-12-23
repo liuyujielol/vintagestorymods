@@ -5,9 +5,10 @@
 #   symbol combination.
 #
 # Entry format (one entry per line; blank lines and lines starting with # are ignored):
-#   item  <item code> [count=1] [weight=1] [attribute=value ...]
-#   block <block code> [count=1] [weight=1] [attribute=value ...]
-#   Only item and block entries are allowed in this file.
+#   item   <item code> [count=1] [weight=1] [attribute=value ...]
+#   block  <block code> [count=1] [weight=1] [attribute=value ...]
+#   entity <entity code> [count=1] [weight=1]
+#   Item, block and entity entries are allowed in this file.
 #
 # Editing notes:
 #   - Edit ModConfig/slotmachine/jackpot.txt for a world-specific copy, or this
@@ -16,6 +17,9 @@
 #   - Weight controls relative chance within this table. A count of 1 on a
 #     stackable item/block is randomized to 1-32 per roll; any other count is
 #     dispensed exactly as written.
+#   - Trader entity codes (game:trader-{gender}-{type}-{climate}) are spawned
+#     with a random gender and the climate variant matching the spawn position;
+#     the gender/climate parts written here only need to be a valid variant.
 #   - Keep one entry per line. Invalid lines are reported and skipped without
 #     discarding valid entries.
 
@@ -270,3 +274,14 @@ block game:lantern-small-up 1 2 glass=quartz lining=plain material=iron
 block game:lantern-small-up 1 2 glass=quartz lining=plain material=meteoriciron
 block game:lantern-small-up 1 3 glass=quartz lining=plain material=steel
 block game:lantern-small-up 1 1 glass=quartz lining=plain material=tinbronze
+
+# ---- entities (9) ----
+entity game:trader-male-agriculture-temperate 1 1
+entity game:trader-male-artisan-temperate 1 1
+entity game:trader-male-buildmaterials-temperate 1 1
+entity game:trader-male-clothing-temperate 1 1
+entity game:trader-male-commodities-temperate 1 1
+entity game:trader-male-furniture-temperate 1 1
+entity game:trader-male-luxuries-temperate 1 1
+entity game:trader-male-survivalgoods-temperate 1 1
+entity game:trader-male-treasurehunter-temperate 1 1

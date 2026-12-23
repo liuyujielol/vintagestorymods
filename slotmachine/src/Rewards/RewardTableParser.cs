@@ -85,11 +85,7 @@ namespace SlotMachine.Rewards
             if (!IsAllowed(fileKind, entryKind))
             {
                 string message;
-                if (fileKind == RewardFileKind.Jackpot)
-                {
-                    message = "entity entries are not allowed in jackpot.txt; use mediocre.txt or oops.txt";
-                }
-                else if (fileKind == RewardFileKind.Oops)
+                if (fileKind == RewardFileKind.Oops)
                 {
                     message = "only entity entries are allowed in oops.txt";
                 }
@@ -242,7 +238,9 @@ namespace SlotMachine.Rewards
             switch (fileKind)
             {
                 case RewardFileKind.Jackpot:
-                    return entryKind == RewardEntryKind.Item || entryKind == RewardEntryKind.Block;
+                    return entryKind == RewardEntryKind.Item ||
+                           entryKind == RewardEntryKind.Block ||
+                           entryKind == RewardEntryKind.Entity;
                 case RewardFileKind.Mediocre:
                     return true;
                 case RewardFileKind.Oops:
