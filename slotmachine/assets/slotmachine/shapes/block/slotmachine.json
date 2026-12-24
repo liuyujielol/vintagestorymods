@@ -4179,36 +4179,18 @@
      },
      "children": [
       {
-       "name": "Reel1_Core",
+       "name": "Reel1_Body00",
        "from": [
-        2.75,
-        12.9,
-        8.2
+        2.6,
+        13.7967,
+        11.78
        ],
        "to": [
-        6.05,
-        15.7,
-        11.0
+        6.2,
+        14.8033,
+        12.13
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#reel-backdrop",
          "uv": [
@@ -4217,35 +4199,14 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
         }
-       }
+       },
+       "rotationX": 33.75,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
       },
       {
        "name": "Reel1_Facet00",
@@ -4260,24 +4221,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -4286,26 +4229,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 33.75,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body01",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -4315,7 +4261,7 @@
          ]
         }
        },
-       "rotationX": 33.75,
+       "rotationX": 11.25,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -4335,24 +4281,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -4361,26 +4289,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 11.25,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body02",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -4390,7 +4321,7 @@
          ]
         }
        },
-       "rotationX": 11.25,
+       "rotationX": -11.25,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -4410,24 +4341,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -4436,26 +4349,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -11.25,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body03",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -4465,7 +4381,7 @@
          ]
         }
        },
-       "rotationX": -11.25,
+       "rotationX": -33.75,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -4485,24 +4401,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -4511,26 +4409,29 @@
           32.0,
           8.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -33.75,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body04",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -4540,7 +4441,7 @@
          ]
         }
        },
-       "rotationX": -33.75,
+       "rotationX": -56.25,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -4560,24 +4461,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -4586,26 +4469,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -56.25,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body05",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -4615,7 +4501,7 @@
          ]
         }
        },
-       "rotationX": -56.25,
+       "rotationX": -78.75,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -4635,24 +4521,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -4661,26 +4529,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -78.75,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body06",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -4690,7 +4561,7 @@
          ]
         }
        },
-       "rotationX": -78.75,
+       "rotationX": -101.25,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -4710,24 +4581,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -4736,26 +4589,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -101.25,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body07",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -4765,7 +4621,7 @@
          ]
         }
        },
-       "rotationX": -101.25,
+       "rotationX": -123.75,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -4785,24 +4641,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -4811,26 +4649,29 @@
           32.0,
           8.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -123.75,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body08",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -4840,7 +4681,7 @@
          ]
         }
        },
-       "rotationX": -123.75,
+       "rotationX": -146.25,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -4860,24 +4701,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -4886,26 +4709,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -146.25,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body09",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -4915,7 +4741,7 @@
          ]
         }
        },
-       "rotationX": -146.25,
+       "rotationX": -168.75,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -4935,24 +4761,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -4961,26 +4769,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -168.75,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body10",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -4990,7 +4801,7 @@
          ]
         }
        },
-       "rotationX": -168.75,
+       "rotationX": 168.75,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -5010,24 +4821,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -5036,26 +4829,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 168.75,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body11",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -5065,7 +4861,7 @@
          ]
         }
        },
-       "rotationX": 168.75,
+       "rotationX": 146.25,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -5085,24 +4881,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -5111,26 +4889,29 @@
           32.0,
           8.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 146.25,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body12",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -5140,7 +4921,7 @@
          ]
         }
        },
-       "rotationX": 146.25,
+       "rotationX": 123.75,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -5160,24 +4941,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -5186,26 +4949,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 123.75,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body13",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -5215,7 +4981,7 @@
          ]
         }
        },
-       "rotationX": 123.75,
+       "rotationX": 101.25,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -5235,24 +5001,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -5261,26 +5009,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 101.25,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body14",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -5290,7 +5041,7 @@
          ]
         }
        },
-       "rotationX": 101.25,
+       "rotationX": 78.75,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -5310,24 +5061,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -5336,26 +5069,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 78.75,
+       "rotationOrigin": [
+        4.4,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel1_Body15",
+       "from": [
+        2.6,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        6.2,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -5365,7 +5101,7 @@
          ]
         }
        },
-       "rotationX": 78.75,
+       "rotationX": 56.25,
        "rotationOrigin": [
         4.4,
         14.3,
@@ -5385,24 +5121,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -5410,33 +5128,6 @@
           0.0,
           32.0,
           8.0
-         ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
          ]
         }
        },
@@ -5524,36 +5215,18 @@
      },
      "children": [
       {
-       "name": "Reel2_Core",
+       "name": "Reel2_Body00",
        "from": [
-        6.35,
-        12.9,
-        8.2
+        6.2,
+        13.7967,
+        11.78
        ],
        "to": [
-        9.65,
-        15.7,
-        11.0
+        9.8,
+        14.8033,
+        12.13
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#reel-backdrop",
          "uv": [
@@ -5562,35 +5235,14 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
         }
-       }
+       },
+       "rotationX": 33.75,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
       },
       {
        "name": "Reel2_Facet00",
@@ -5605,24 +5257,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -5631,26 +5265,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 33.75,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body01",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -5660,7 +5297,7 @@
          ]
         }
        },
-       "rotationX": 33.75,
+       "rotationX": 11.25,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -5680,24 +5317,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -5706,26 +5325,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 11.25,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body02",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -5735,7 +5357,7 @@
          ]
         }
        },
-       "rotationX": 11.25,
+       "rotationX": -11.25,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -5755,24 +5377,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -5781,26 +5385,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -11.25,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body03",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -5810,7 +5417,7 @@
          ]
         }
        },
-       "rotationX": -11.25,
+       "rotationX": -33.75,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -5830,24 +5437,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -5856,26 +5445,29 @@
           32.0,
           8.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -33.75,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body04",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -5885,7 +5477,7 @@
          ]
         }
        },
-       "rotationX": -33.75,
+       "rotationX": -56.25,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -5905,24 +5497,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -5931,26 +5505,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -56.25,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body05",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -5960,7 +5537,7 @@
          ]
         }
        },
-       "rotationX": -56.25,
+       "rotationX": -78.75,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -5980,24 +5557,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -6006,26 +5565,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -78.75,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body06",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -6035,7 +5597,7 @@
          ]
         }
        },
-       "rotationX": -78.75,
+       "rotationX": -101.25,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -6055,24 +5617,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -6081,26 +5625,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -101.25,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body07",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -6110,7 +5657,7 @@
          ]
         }
        },
-       "rotationX": -101.25,
+       "rotationX": -123.75,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -6130,24 +5677,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -6156,26 +5685,29 @@
           32.0,
           8.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -123.75,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body08",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -6185,7 +5717,7 @@
          ]
         }
        },
-       "rotationX": -123.75,
+       "rotationX": -146.25,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -6205,24 +5737,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -6231,26 +5745,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -146.25,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body09",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -6260,7 +5777,7 @@
          ]
         }
        },
-       "rotationX": -146.25,
+       "rotationX": -168.75,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -6280,24 +5797,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -6306,26 +5805,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -168.75,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body10",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -6335,7 +5837,7 @@
          ]
         }
        },
-       "rotationX": -168.75,
+       "rotationX": 168.75,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -6355,24 +5857,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -6381,26 +5865,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 168.75,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body11",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -6410,7 +5897,7 @@
          ]
         }
        },
-       "rotationX": 168.75,
+       "rotationX": 146.25,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -6430,24 +5917,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -6456,26 +5925,29 @@
           32.0,
           8.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 146.25,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body12",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -6485,7 +5957,7 @@
          ]
         }
        },
-       "rotationX": 146.25,
+       "rotationX": 123.75,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -6505,24 +5977,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -6531,26 +5985,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 123.75,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body13",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -6560,7 +6017,7 @@
          ]
         }
        },
-       "rotationX": 123.75,
+       "rotationX": 101.25,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -6580,24 +6037,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -6606,26 +6045,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 101.25,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body14",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -6635,7 +6077,7 @@
          ]
         }
        },
-       "rotationX": 101.25,
+       "rotationX": 78.75,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -6655,24 +6097,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -6681,26 +6105,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 78.75,
+       "rotationOrigin": [
+        8.0,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel2_Body15",
+       "from": [
+        6.2,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        9.8,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -6710,7 +6137,7 @@
          ]
         }
        },
-       "rotationX": 78.75,
+       "rotationX": 56.25,
        "rotationOrigin": [
         8.0,
         14.3,
@@ -6730,24 +6157,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -6755,33 +6164,6 @@
           0.0,
           32.0,
           8.0
-         ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
          ]
         }
        },
@@ -6869,36 +6251,18 @@
      },
      "children": [
       {
-       "name": "Reel3_Core",
+       "name": "Reel3_Body00",
        "from": [
-        9.95,
-        12.9,
-        8.2
+        9.8,
+        13.7967,
+        11.78
        ],
        "to": [
-        13.25,
-        15.7,
-        11.0
+        13.4,
+        14.8033,
+        12.13
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#reel-backdrop",
          "uv": [
@@ -6907,35 +6271,14 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
         }
-       }
+       },
+       "rotationX": 33.75,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
       },
       {
        "name": "Reel3_Facet00",
@@ -6950,24 +6293,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -6976,26 +6301,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 33.75,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body01",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7005,7 +6333,7 @@
          ]
         }
        },
-       "rotationX": 33.75,
+       "rotationX": 11.25,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7025,24 +6353,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -7051,26 +6361,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 11.25,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body02",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7080,7 +6393,7 @@
          ]
         }
        },
-       "rotationX": 11.25,
+       "rotationX": -11.25,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7100,24 +6413,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -7126,26 +6421,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -11.25,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body03",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7155,7 +6453,7 @@
          ]
         }
        },
-       "rotationX": -11.25,
+       "rotationX": -33.75,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7175,24 +6473,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-gear",
          "uv": [
@@ -7201,26 +6481,29 @@
           32.0,
           8.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -33.75,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body04",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7230,7 +6513,7 @@
          ]
         }
        },
-       "rotationX": -33.75,
+       "rotationX": -56.25,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7250,24 +6533,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -7276,26 +6541,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -56.25,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body05",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7305,7 +6573,7 @@
          ]
         }
        },
-       "rotationX": -56.25,
+       "rotationX": -78.75,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7325,24 +6593,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -7351,26 +6601,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -78.75,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body06",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7380,7 +6633,7 @@
          ]
         }
        },
-       "rotationX": -78.75,
+       "rotationX": -101.25,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7400,24 +6653,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -7426,26 +6661,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -101.25,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body07",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7455,7 +6693,7 @@
          ]
         }
        },
-       "rotationX": -101.25,
+       "rotationX": -123.75,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7475,24 +6713,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-rusty-gear",
          "uv": [
@@ -7501,26 +6721,29 @@
           32.0,
           8.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -123.75,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body08",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7530,7 +6753,7 @@
          ]
         }
        },
-       "rotationX": -123.75,
+       "rotationX": -146.25,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7550,24 +6773,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -7576,26 +6781,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -146.25,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body09",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7605,7 +6813,7 @@
          ]
         }
        },
-       "rotationX": -146.25,
+       "rotationX": -168.75,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7625,24 +6833,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -7651,26 +6841,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": -168.75,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body10",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7680,7 +6873,7 @@
          ]
         }
        },
-       "rotationX": -168.75,
+       "rotationX": 168.75,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7700,24 +6893,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -7726,26 +6901,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 168.75,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body11",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7755,7 +6933,7 @@
          ]
         }
        },
-       "rotationX": 168.75,
+       "rotationX": 146.25,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7775,24 +6953,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-locust",
          "uv": [
@@ -7801,26 +6961,29 @@
           32.0,
           8.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 146.25,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body12",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7830,7 +6993,7 @@
          ]
         }
        },
-       "rotationX": 146.25,
+       "rotationX": 123.75,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7850,24 +7013,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -7876,26 +7021,29 @@
           32.0,
           32.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 123.75,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body13",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7905,7 +7053,7 @@
          ]
         }
        },
-       "rotationX": 123.75,
+       "rotationX": 101.25,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -7925,24 +7073,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -7951,26 +7081,29 @@
           32.0,
           24.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 101.25,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body14",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -7980,7 +7113,7 @@
          ]
         }
        },
-       "rotationX": 101.25,
+       "rotationX": 78.75,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -8000,24 +7133,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -8026,26 +7141,29 @@
           32.0,
           16.0
          ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
+        }
+       },
+       "rotationX": 78.75,
+       "rotationOrigin": [
+        11.6,
+        14.3,
+        9.6
+       ]
+      },
+      {
+       "name": "Reel3_Body15",
+       "from": [
+        9.8,
+        13.7967,
+        11.78
+       ],
+       "to": [
+        13.4,
+        14.8033,
+        12.13
+       ],
+       "faces": {
+        "south": {
          "texture": "#reel-backdrop",
          "uv": [
           0.0,
@@ -8055,7 +7173,7 @@
          ]
         }
        },
-       "rotationX": 78.75,
+       "rotationX": 56.25,
        "rotationOrigin": [
         11.6,
         14.3,
@@ -8075,24 +7193,6 @@
         12.15
        ],
        "faces": {
-        "north": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "east": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
         "south": {
          "texture": "#symbol-turnip",
          "uv": [
@@ -8100,33 +7200,6 @@
           0.0,
           32.0,
           8.0
-         ]
-        },
-        "west": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "up": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
-         ]
-        },
-        "down": {
-         "texture": "#reel-backdrop",
-         "uv": [
-          0.0,
-          0.0,
-          32.0,
-          32.0
          ]
         }
        },

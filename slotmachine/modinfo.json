@@ -6,7 +6,7 @@
     "skye"
   ],
   "description": "Place the slot machine and right-click it with a rusty gear to spin the three reels.\nThree matching symbols give a high reward, a mediocre reward or summon a hostile creature; three different symbols trigger a random event.\nExchange red meat for 10 rusty gears or bushmeat for 1 rusty gear.\nOnly rusty gears, red meat and bushmeat can be inserted; every other item is rejected, and outcome weights and exchange payouts are configurable.",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "dependencies": {
     "game": "1.22.8"
   }
